@@ -1,0 +1,148 @@
+.page-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 28px;
+}
+
+.page-eyebrow {
+  margin: 0 0 4px;
+  font-family: var(--mono);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--terracota);
+}
+
+.page-title {
+  margin: 0 0 4px;
+  font-family: var(--serif);
+  font-size: 30px;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.page-subtitle {
+  margin: 0;
+  color: var(--texto-suave);
+  font-size: 14.5px;
+}
+
+.page-actions {
+  display: flex;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 9px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.badge-leve {
+  background: var(--verde-bg);
+  color: var(--verde);
+}
+
+.badge-moderada {
+  background: var(--gold-bg);
+  color: var(--gold);
+}
+
+.badge-grave {
+  background: var(--terracota-bg);
+  color: var(--terracota);
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  padding: 48px 24px;
+  color: var(--texto-fraco);
+}
+
+.empty-title {
+  margin: 6px 0 0;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--texto-suave);
+}
+
+.empty-subtitle {
+  margin: 0;
+  font-size: 13.5px;
+  max-width: 320px;
+  line-height: 1.5;
+}
+
+/* Botões genéricos reutilizados nas páginas */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
+.btn-primary {
+  background: var(--petrol);
+  color: white;
+}
+.btn-primary:hover:not(:disabled) {
+  background: var(--petrol-light);
+}
+
+.btn-secondary {
+  background: var(--paper-raised);
+  border-color: var(--linha-forte);
+  color: var(--ink);
+}
+.btn-secondary:hover:not(:disabled) {
+  border-color: var(--petrol-light);
+  color: var(--petrol);
+}
+
+.btn-danger-ghost {
+  background: transparent;
+  color: var(--terracota);
+}
+.btn-danger-ghost:hover:not(:disabled) {
+  background: var(--terracota-bg);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--texto-suave);
+}
+.btn-ghost:hover:not(:disabled) {
+  background: rgba(0,0,0,0.04);
+  color: var(--ink);
+}
+
+.card {
+  background: var(--paper-raised);
+  border: 1px solid var(--linha);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-card);
+}

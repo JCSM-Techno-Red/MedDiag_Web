@@ -1,0 +1,22 @@
+fastapi==0.115.0
+starlette==0.38.6
+uvicorn[standard]==0.32.0
+sqlalchemy==2.0.51
+alembic==1.14.0
+slowapi==0.1.9
+cryptography==43.0.3
+apscheduler==3.10.4
+pydantic==2.9.2
+pydantic-core==2.23.4
+email-validator==2.3.0
+python-jose[cryptography]==3.5.0
+bcrypt==4.2.0
+python-multipart==0.0.12
+python-dotenv==1.0.1
+reportlab==4.2.5
+# Backend de renderização PNG usado apenas pelo endpoint de exportação de
+# imagem do Mapa Corporal (reportlab.graphics.renderPM). Requer a biblioteca
+# de sistema libcairo2 (Debian/Ubuntu: `apt install libcairo2`); o endpoint
+# retorna erro 503 com instruções caso a biblioteca não esteja disponível,
+# sem afetar o restante da aplicação.
+rlPyCairo==0.4.0

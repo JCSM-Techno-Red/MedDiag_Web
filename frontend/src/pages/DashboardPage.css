@@ -1,0 +1,308 @@
+.dash-erro {
+  margin-bottom: 18px;
+  padding: 11px 14px;
+  background: var(--terracota-bg);
+  color: var(--terracota);
+  border-radius: var(--radius-sm);
+  font-size: 13.5px;
+}
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 420px) 1fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.dash-col {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* --- Paciente --- */
+.dash-paciente {
+  padding: 16px;
+}
+
+.dash-paciente-selecionado {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.dash-paciente-avatar {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--gold-bg);
+  color: var(--gold);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dash-paciente-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.dash-paciente-info strong {
+  font-size: 15px;
+  color: var(--ink);
+}
+
+.dash-paciente-info span {
+  font-size: 12.5px;
+  color: var(--texto-fraco);
+}
+
+.dash-paciente-vazio {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.dash-paciente-vazio span {
+  font-size: 14px;
+  color: var(--texto-fraco);
+}
+
+/* --- Sintomas --- */
+.dash-sintomas {
+  padding: 18px 18px 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-sintomas-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.dash-sintomas-header h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dash-contador {
+  font-family: var(--mono);
+  font-size: 12px;
+  color: var(--petrol);
+  font-weight: 600;
+}
+
+.dash-busca {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--radius-sm);
+  color: var(--texto-fraco);
+  margin-bottom: 10px;
+}
+
+.dash-busca input {
+  border: none;
+  outline: none;
+  flex: 1;
+  font-size: 14px;
+  background: transparent;
+  color: var(--ink);
+}
+
+.dash-lista-sintomas {
+  height: 320px;
+  overflow-y: auto;
+  border: 1px solid var(--linha);
+  border-radius: var(--radius-sm);
+  padding: 4px;
+}
+
+.dash-sem-sintomas {
+  padding: 24px;
+  text-align: center;
+  color: var(--texto-fraco);
+  font-size: 13.5px;
+}
+
+.dash-sintoma-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 13.8px;
+  color: var(--ink);
+}
+
+.dash-sintoma-item:hover {
+  background: var(--paper);
+}
+
+.dash-sintoma-item input {
+  accent-color: var(--petrol);
+  width: 15px;
+  height: 15px;
+  flex-shrink: 0;
+}
+
+.dash-sintomas-footer {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.dash-sintomas-footer .btn {
+  padding: 7px 10px;
+  font-size: 13px;
+}
+
+/* --- Mapa corporal --- */
+.dash-mapa-corporal {
+  padding: 18px 18px 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.dash-mapa-subtitulo {
+  margin: 0 0 12px;
+  font-size: 12.5px;
+  color: var(--texto-fraco);
+  line-height: 1.4;
+}
+
+.dash-executar {
+  width: 100%;
+  justify-content: center;
+  padding: 13px;
+  font-size: 15px;
+}
+
+/* --- Resultados --- */
+.dash-resultados {
+  padding: 22px 24px 28px;
+  min-height: 480px;
+}
+
+.dash-resultados-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18px;
+}
+
+.dash-resultados-titulo {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dash-resultado-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dash-resultado-item {
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--linha);
+}
+
+.dash-resultado-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.dash-resultado-topo {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.dash-resultado-nome {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dash-resultado-nome strong {
+  font-size: 16px;
+  font-family: var(--serif);
+  color: var(--ink);
+}
+
+.dash-resultado-pct {
+  font-family: var(--mono);
+  font-weight: 600;
+  font-size: 17px;
+  color: var(--petrol);
+  flex-shrink: 0;
+}
+
+.dash-resultado-barra {
+  height: 6px;
+  background: var(--paper);
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.dash-resultado-barra-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--sky), var(--petrol));
+  border-radius: 999px;
+  transition: width 0.4s ease;
+}
+
+.dash-resultado-desc {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+  color: var(--texto-suave);
+  line-height: 1.5;
+}
+
+.dash-resultado-detalhes summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--petrol);
+  list-style: none;
+}
+
+.dash-resultado-detalhes summary::-webkit-details-marker {
+  display: none;
+}
+
+.dash-resultado-tratamento,
+.dash-resultado-sintomas-match {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--texto-suave);
+  line-height: 1.5;
+}
+
+@media (max-width: 980px) {
+  .dash-grid {
+    grid-template-columns: 1fr;
+  }
+}

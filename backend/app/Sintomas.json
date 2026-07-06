@@ -1,0 +1,7002 @@
+{
+  "sintomas": {
+    "fisicos": [
+      "acne inflamatória",
+      "acolia fecal",
+      "acromegalia",
+      "adenomegalia",
+      "afasia",
+      "afasia expressiva",
+      "afasia receptiva",
+      "afonia",
+      "afundamento cognitivo",
+      "ageusia",
+      "agnosia",
+      "alodinia",
+      "alopecia",
+      "alteração da consciência",
+      "alteração súbita da consciência",
+      "alternância diarreia-constipação",
+      "alívio após o ato",
+      "amaurose",
+      "amenorreia",
+      "amígdalas inchadas",
+      "anasarca",
+      "anemia por infecção",
+      "anestesia",
+      "angina",
+      "angina estável",
+      "angina instável",
+      "anorexia",
+      "anosmia",
+      "anosognosia",
+      "anúria",
+      "aperto no peito",
+      "apneia",
+      "apraxia",
+      "aranhas vasculares",
+      "ardência",
+      "ardência ao urinar",
+      "arritmia",
+      "artralgia",
+      "ascite",
+      "astenia",
+      "ataxia",
+      "atetose",
+      "atrofia muscular",
+      "aumento da frequência urinária",
+      "aumento de peso inexplicado",
+      "aumento do apetite",
+      "aura visual",
+      "aura visual em zigue-zague",
+      "ausência",
+      "ausência de menstruação",
+      "automatismos",
+      "azia",
+      "azia frequente após refeições",
+      "balismo",
+      "baqueteamento digital",
+      "batimentos irregulares",
+      "baço aumentado",
+      "bloqueio cardíaco",
+      "boca seca",
+      "boca torta",
+      "bolhas",
+      "bolhas que estouram e formam crosta",
+      "bradicardia",
+      "bradicinesia",
+      "bradipneia",
+      "bursite",
+      "bócio",
+      "calafrios",
+      "calafrios com tremores",
+      "calafrios intensos",
+      "calvície",
+      "candidíase oral",
+      "cansaço",
+      "cansaço extremo",
+      "cansaço que não melhora com repouso",
+      "caquexia",
+      "catarro",
+      "cefaleia",
+      "cefaleia em salvas",
+      "cefaleia intensa",
+      "cefaleia latejante",
+      "cefaleia tensional",
+      "cegueira",
+      "cegueira noturna",
+      "celulite infecciosa",
+      "ceratite",
+      "cervicalgia",
+      "cetonúria",
+      "chiado audível à distância",
+      "chiado no peito",
+      "choques",
+      "cianose",
+      "cianose labial",
+      "cianose periférica",
+      "cicatrização lenta",
+      "cicatrização prejudicada",
+      "cilindrúria",
+      "circulação colateral abdominal",
+      "ciática",
+      "claudicação",
+      "claudicação intermitente",
+      "coceira",
+      "coceira intensa",
+      "coceira no nariz",
+      "coceira nos olhos",
+      "comedões",
+      "compulsão alimentar",
+      "confusão aguda",
+      "confusão pós-ictal",
+      "confusão súbita",
+      "congestão nasal",
+      "conjuntivite",
+      "constipação",
+      "consultas médicas frequentes",
+      "contratura muscular",
+      "controle excessivo do parceiro",
+      "convulsão",
+      "coração acelerado",
+      "coreia",
+      "corrimento nasal",
+      "corrimento uretral",
+      "corrimento vaginal",
+      "cotovelo de tenista",
+      "crepitação",
+      "crepitação articular",
+      "crise convulsiva",
+      "crostas na pele",
+      "cãibra",
+      "cólica abdominal",
+      "cólica menstrual",
+      "dedos em baqueta de tambor",
+      "defesa abdominal",
+      "deformidade articular",
+      "depósito de cristais na pele",
+      "dermatite de contato",
+      "derrame pericárdico",
+      "derrame pleural",
+      "descamação",
+      "desequilíbrio",
+      "desmaio",
+      "desmaio após esforço",
+      "desorientação aguda",
+      "diarreia",
+      "diarreia aquosa",
+      "diarreia com muco e sangue",
+      "diarreia com sangue",
+      "diarreia crônica",
+      "diarreia há mais de 2 semanas",
+      "dificuldade para dormir longe de figuras de apego",
+      "dificuldade para engolir",
+      "dificuldade para falar",
+      "dificuldade para iniciar a micção",
+      "dificuldade para realizar tarefas do dia a dia",
+      "dificuldade para respirar",
+      "dificuldade para tomada de decisão",
+      "dificuldade súbita para falar",
+      "diminuição da audição",
+      "diminuição da libido",
+      "diminuição da urina",
+      "diminuição da visão",
+      "diplopia",
+      "disartria",
+      "discinesia",
+      "disdiadococinesia",
+      "disenteria",
+      "disfagia",
+      "disfagia progressiva",
+      "disfonia",
+      "disfunção erétil",
+      "dismenorreia",
+      "dismetria",
+      "dispareunia",
+      "dispneia",
+      "dispneia aos esforços",
+      "dispneia em repouso",
+      "dispneia paroxística noturna",
+      "dispneia progressiva",
+      "distensão abdominal",
+      "distensão abdominal após refeições",
+      "distonia",
+      "disúria",
+      "disúria progressiva",
+      "dor abdominal",
+      "dor abdominal difusa",
+      "dor abdominal em queimação",
+      "dor abdominal inferior",
+      "dor abdominal periumbilical",
+      "dor abdominal que melhora com alimentação",
+      "dor abdominal que piora após comer",
+      "dor abdominal que piora à noite",
+      "dor abdominal recorrente",
+      "dor abdominal superior",
+      "dor antes do aparecimento de bolhas",
+      "dor ao engolir",
+      "dor ao respirar",
+      "dor ao toque",
+      "dor ao urinar",
+      "dor ao urinar intensa",
+      "dor após alimentação",
+      "dor articular",
+      "dor articular intensa",
+      "dor atrás dos olhos",
+      "dor cervical",
+      "dor ciática",
+      "dor crônica difusa",
+      "dor de cabeça",
+      "dor de cabeça bilateral",
+      "dor de cabeça frontal",
+      "dor de cabeça intensa",
+      "dor de cabeça latejante",
+      "dor de cabeça matinal",
+      "dor de cabeça occipital",
+      "dor de cabeça pulsátil",
+      "dor de cabeça pulsátil unilateral",
+      "dor de cabeça que piora com esforço",
+      "dor de cabeça que piora com luz",
+      "dor de cabeça unilateral",
+      "dor de dente",
+      "dor de garganta",
+      "dor de ouvido",
+      "dor difusa no corpo",
+      "dor dorsal",
+      "dor durante relação sexual",
+      "dor em barra abdominal",
+      "dor em cólica",
+      "dor em cólica que vem e vai",
+      "dor em pontos sensíveis",
+      "dor em queimação na pele",
+      "dor facial",
+      "dor generalizada",
+      "dor generalizada que piora com o estresse",
+      "dor intensa nas articulações após febre",
+      "dor irradiada para a perna",
+      "dor local",
+      "dor lombar",
+      "dor lombar intensa",
+      "dor lombar que irradia para a virilha",
+      "dor menstrual",
+      "dor muscular",
+      "dor na coluna",
+      "dor na perna ao caminhar",
+      "dor na planta do pé",
+      "dor na virilha",
+      "dor nas articulações",
+      "dor nas costas",
+      "dor nas costas que piora ao sentar",
+      "dor nas solas dos pés",
+      "dor neuropática",
+      "dor no calcanhar",
+      "dor no calcanhar ao primeiro passo",
+      "dor no estômago",
+      "dor no hipocôndrio direito",
+      "dor no hálux",
+      "dor no joelho",
+      "dor no ombro",
+      "dor no peito",
+      "dor no peito em aperto",
+      "dor no peito que irradia para a mandíbula",
+      "dor no peito que irradia para as costas",
+      "dor no peito que irradia para o braço",
+      "dor no quadril",
+      "dor nos calcanhares",
+      "dor nos músculos",
+      "dor nos seios da face",
+      "dor ocular",
+      "dor ocular súbita intensa",
+      "dor precordial",
+      "dor pélvica crônica",
+      "dor pélvica na menstruação",
+      "dor que irradia para o dorso",
+      "dor que irradia pela perna",
+      "dor que melhora com alimentação",
+      "dor que melhora com movimento",
+      "dor que piora ao sentar",
+      "dor que piora ao tossir ou espirrar",
+      "dor que piora com o repouso",
+      "dor que piora pela manhã",
+      "dor retro-orbital",
+      "dor retroesternal",
+      "dor simétrica nas mãos",
+      "dor simétrica nos joelhos",
+      "dor suprapúbica",
+      "dor testicular",
+      "dor testicular crônica",
+      "dor torácica",
+      "dor torácica intensa",
+      "dor torácica que piora com a respiração",
+      "dor torácica que piora com a tosse",
+      "dor unilateral",
+      "dormência",
+      "dormência súbita",
+      "eczema",
+      "edema",
+      "edema articular",
+      "edema de membros inferiores",
+      "edema facial",
+      "edema palpebral",
+      "edema periorbitário",
+      "ejaculação precoce",
+      "ejaculação retardada",
+      "emagrecimento",
+      "emagrecimento importante",
+      "emagrecimento rápido sem motivo",
+      "empachamento",
+      "encefalopatia hepática",
+      "endometriose",
+      "engasgos",
+      "enjoo",
+      "enurese noturna",
+      "enxaqueca",
+      "epicondilite",
+      "epilepsia",
+      "epistaxe",
+      "equimoses",
+      "eritema",
+      "eritema e calor local",
+      "eritema localizado",
+      "eritema migratório",
+      "eructação",
+      "erupção cutânea",
+      "erupção cutânea após febre",
+      "erupção cutânea após o início da febre",
+      "erupção que segue um trajeto de nervo",
+      "escarro",
+      "escotomas",
+      "espasmo muscular",
+      "espasmos",
+      "espasticidade",
+      "espirros",
+      "espirros frequentes",
+      "esplenomegalia",
+      "esplenomegalia por infecção",
+      "estalos articulares dolorosos",
+      "estalos nas articulações",
+      "esteatorreia",
+      "estertores",
+      "estridor",
+      "evacuação dolorosa",
+      "exantema",
+      "exantema morbiliforme",
+      "excesso de pelos",
+      "exoftalmia",
+      "expectoração",
+      "expectoração amarelada",
+      "expectoração esverdeada",
+      "expectoração purulenta",
+      "extremidades azuladas",
+      "fadiga",
+      "fadiga crônica inexplicada",
+      "falta de apetite",
+      "falta de ar",
+      "falta de ar aos mínimos esforços",
+      "falta de ar progressiva",
+      "falta de ar súbita",
+      "fasciculações",
+      "fascite plantar",
+      "febre",
+      "febre alta",
+      "febre alta persistente",
+      "febre baixa",
+      "febre de início súbito",
+      "febre de origem indeterminada",
+      "febre em picos",
+      "febre intermitente",
+      "febre prolongada",
+      "febre quartã",
+      "febre que não cede com antitérmico",
+      "febre que vai e volta em dias alternados",
+      "febre terçã",
+      "febre vespertina",
+      "fenômeno de raynaud",
+      "ferida que não cicatriza há semanas",
+      "feridas que não cicatrizam",
+      "fezes amolecidas",
+      "fezes claras",
+      "fezes com muco",
+      "fezes com sangue",
+      "fezes duras",
+      "fezes em fita",
+      "fezes escuras",
+      "fezes gordurosas",
+      "fibrilação atrial",
+      "flacidez",
+      "flatulência",
+      "fogachos",
+      "fome constante mesmo após comer",
+      "fome excessiva",
+      "fonofobia",
+      "formigamento",
+      "formigamento que desce pela perna",
+      "fotofobia",
+      "fotofobia intensa",
+      "fotossensibilidade",
+      "fraqueza",
+      "fraqueza muscular",
+      "fraqueza progressiva nas pernas",
+      "fraqueza repentina de um lado do corpo",
+      "fraqueza súbita",
+      "fígado aumentado",
+      "fístulas",
+      "galactorreia",
+      "gangrena",
+      "ganho de peso",
+      "ganho de peso inexplicado",
+      "garganta inflamada",
+      "garganta seca",
+      "garganta vermelha",
+      "gases",
+      "ginecomastia",
+      "gosto amargo na boca",
+      "gotejamento pós-miccional",
+      "gânglios inchados",
+      "halitose",
+      "halos ao redor de luzes",
+      "hematomas",
+      "hematêmese",
+      "hematúria",
+      "hemiplegia",
+      "hemoptise",
+      "hemorragia digestiva",
+      "hepatomegalia",
+      "herpes recorrente",
+      "hesitação urinária",
+      "hidrocele",
+      "hiperalgesia",
+      "hiperemia ocular",
+      "hiperestesia",
+      "hiperglicemia",
+      "hiperpigmentação",
+      "hipersensibilidade a críticas",
+      "hipersensibilidade muscular",
+      "hipertensão arterial",
+      "hipertermia",
+      "hipertonia",
+      "hipoacusia",
+      "hipoestesia",
+      "hipoglicemia",
+      "hipomimia",
+      "hipopigmentação",
+      "hipotensão arterial",
+      "hipotensão postural",
+      "hipotermia",
+      "hipotonia",
+      "hipoxemia",
+      "hirsutismo",
+      "hálito cetônico",
+      "icterícia",
+      "icterícia progressiva",
+      "impotência",
+      "inchaço",
+      "inchaço abdominal",
+      "inchaço articular",
+      "inchaço assimétrico na perna",
+      "inchaço em uma única articulação",
+      "inchaço nas pernas",
+      "inchaço no pescoço visível",
+      "inchaço nos pés",
+      "inchaço nos tornozelos",
+      "inchaço progressivo nas pernas",
+      "inchaço testicular",
+      "incontinência fecal",
+      "incontinência urinária",
+      "incontinência urinária durante crise",
+      "incoordenação",
+      "indisposição",
+      "infecções de repetição",
+      "infecções recorrentes",
+      "inflamação ao longo do vaso linfático",
+      "instabilidade",
+      "instabilidade ao andar",
+      "intestino preso",
+      "intolerância a alimentos gordurosos",
+      "intolerância a gorduras",
+      "intolerância ao calor",
+      "intolerância ao esforço",
+      "intolerância ao frio",
+      "intolerância nova ao calor",
+      "intolerância nova ao frio",
+      "irradiação para braço esquerdo",
+      "irradiação para dorso",
+      "irradiação para mandíbula",
+      "irradiação para virilha",
+      "jato urinário fraco",
+      "jato urinário interrompido",
+      "labirintite",
+      "lacrimejamento",
+      "lentidão para iniciar movimentos",
+      "lesão em asa de borboleta",
+      "lesões de pele",
+      "lesões em forma de anel",
+      "lesões eritematosas",
+      "lesões que coçam muito",
+      "lesões simétricas",
+      "letra cada vez menor ao escrever",
+      "leucocitose",
+      "leucopenia",
+      "leucorreia",
+      "limitação de movimento",
+      "limites imprecisos na pele",
+      "linfadenopatia",
+      "linfangite",
+      "linfonodo borrachoso",
+      "linfonodo pétreo",
+      "linfonodos aumentados",
+      "linfonodos dolorosos",
+      "lipotimia",
+      "lombalgia",
+      "lábios azulados",
+      "mal-estar geral",
+      "mal-estar que piora ao longo do dia",
+      "mancha escura que cresce",
+      "manchas na pele",
+      "manchas roxas na pele sem motivo aparente",
+      "manchas vermelhas pelo corpo",
+      "manchas vermelhas que descamam",
+      "manchas vermelhas que não somem à pressão",
+      "marcha anserina",
+      "marcha arrastada",
+      "marcha atáxica",
+      "marcha ceifante",
+      "marcha escarvante",
+      "marcha lenta",
+      "marcha parkinsoniana",
+      "mau hálito",
+      "melena",
+      "menorragia",
+      "menstruação abundante",
+      "metrorragia",
+      "mialgia",
+      "micrografia",
+      "micção frequente",
+      "migração para fossa ilíaca direita",
+      "mioclonias",
+      "mioma",
+      "mixedema",
+      "monoplegia",
+      "mordedura de língua",
+      "moscas volantes",
+      "muco nas fezes",
+      "mãos e pés frios",
+      "nariz entupido",
+      "nariz escorrendo",
+      "necrose",
+      "neuralgia pós-herpética",
+      "neuropatia periférica",
+      "nistagmo",
+      "noctúria",
+      "noctúria frequente",
+      "náusea",
+      "nódulo na tireoide",
+      "nódulo subcutâneo",
+      "nódulo testicular",
+      "nódulos",
+      "nódulos reumatoides",
+      "obesidade",
+      "obstrução nasal",
+      "odinofagia",
+      "odinofagia intensa",
+      "olho vermelho com dor",
+      "olhos amarelados",
+      "olhos inchados",
+      "olhos lacrimejantes",
+      "olhos secos",
+      "olhos vermelhos",
+      "oligúria",
+      "ondas de calor",
+      "onicomicose",
+      "onicólise",
+      "opressão torácica",
+      "ortopneia",
+      "otalgia",
+      "otorragia",
+      "otorreia",
+      "palidez",
+      "palpitação",
+      "palpitação súbita",
+      "paralisia",
+      "paralisia do nervo facial",
+      "paralisia facial",
+      "paraplegia",
+      "paresia",
+      "parestesia",
+      "pele amarelada",
+      "pele com escamas prateadas",
+      "pele e olhos amarelados",
+      "pele escamosa",
+      "pele espessada",
+      "pele muito seca e fria",
+      "pele oleosa",
+      "pele pálida",
+      "pele seca",
+      "perda auditiva",
+      "perda da voz",
+      "perda de apetite",
+      "perda de campo visual",
+      "perda de consciência",
+      "perda de consciência súbita",
+      "perda de equilíbrio ao andar",
+      "perda de força em um braço",
+      "perda de força em uma perna",
+      "perda de massa muscular",
+      "perda de olfato",
+      "perda de olfato súbita",
+      "perda de paladar",
+      "perda de peso",
+      "perda de peso com apetite preservado",
+      "perda de peso inexplicada",
+      "perda de peso mesmo comendo bem",
+      "perda de sensibilidade nas extremidades",
+      "perda de visão",
+      "perda do desejo sexual",
+      "perda visual súbita",
+      "petéquias",
+      "pigarro",
+      "pinta que muda de cor",
+      "piora com atividade",
+      "placas",
+      "placas eritematosas",
+      "placas na garganta",
+      "plaquetopenia",
+      "plenitude auricular",
+      "pleurisia",
+      "pleurite",
+      "polaciúria",
+      "polidipsia",
+      "polifagia",
+      "polifagia noturna",
+      "poliúria",
+      "pontada no peito",
+      "postura curvada",
+      "pressão baixa",
+      "pressão ocular aumentada",
+      "prisão de ventre",
+      "prolapso genital",
+      "prostração",
+      "proteinúria",
+      "prurido",
+      "prurido intenso",
+      "prurido nasal",
+      "prurido no nariz",
+      "prurido ocular",
+      "prurido vaginal",
+      "próstata aumentada",
+      "pulso forte",
+      "pulso fraco",
+      "pápulas",
+      "púrpura",
+      "pústulas",
+      "queda de cabelo",
+      "queda de cabelo difusa",
+      "queda frequente",
+      "queimação",
+      "queimação no estômago",
+      "queimação no peito",
+      "queimação que piora ao deitar",
+      "rash cutâneo",
+      "reflexo anormal",
+      "refluxo",
+      "regurgitação",
+      "respiração de Cheyne-Stokes",
+      "respiração ofegante",
+      "respiração ruidosa",
+      "respiração rápida e superficial",
+      "ressecamento vaginal",
+      "retenção urinária",
+      "rigidez",
+      "rigidez articular",
+      "rigidez de nuca",
+      "rigidez de nuca leve",
+      "rigidez matinal",
+      "rigidez muscular",
+      "rigidez muscular generalizada",
+      "rigidez que dura mais de uma hora",
+      "rinorreia",
+      "roncos",
+      "rosácea",
+      "rouquidão",
+      "rubor facial",
+      "rubor nas extremidades",
+      "saciedade precoce",
+      "salivação excessiva",
+      "sangramento ao evacuar",
+      "sangramento de gengiva",
+      "sangramento irregular",
+      "sangramento nasal",
+      "sangramento no ouvido",
+      "sangramento pós-menopausa",
+      "sangramento retal",
+      "sangramento vaginal",
+      "sangue na urina",
+      "sangue visível na urina",
+      "sarcopenia",
+      "saturação baixa de oxigênio",
+      "secreção nasal purulenta",
+      "secreção no ouvido",
+      "secreção ocular",
+      "secreção pulmonar",
+      "secura vaginal",
+      "sede excessiva",
+      "sede intensa e constante",
+      "sensação de areia",
+      "sensação de bexiga não esvaziada",
+      "sensação de bolo na garganta",
+      "sensação de coração disparado",
+      "sensação de desmaio",
+      "sensação de ouvido tampado",
+      "sensibilidade à luz",
+      "sialorreia",
+      "sibilos",
+      "simetria articular",
+      "sinal de Babinski",
+      "sinal de blumberg",
+      "sinal de lhermitte",
+      "sinal de murphy",
+      "sinusite",
+      "sobrepeso",
+      "sopro cardíaco",
+      "sudorese",
+      "sudorese fria",
+      "suor excessivo",
+      "suor frio por hipoglicemia",
+      "suor noturno",
+      "suor noturno que molha a roupa de cama",
+      "suores profusos após febre",
+      "surdez",
+      "síncope",
+      "síncope cardiogênica",
+      "síndrome do manguito rotador",
+      "taquicardia",
+      "taquipneia",
+      "tendinite",
+      "tenesmo",
+      "tetraplegia",
+      "tinnitus",
+      "tofos",
+      "tontura",
+      "tontura intensa",
+      "tontura por queda de açúcar",
+      "torcicolo",
+      "tosse",
+      "tosse com catarro",
+      "tosse com piora noturna",
+      "tosse com sangue",
+      "tosse crônica",
+      "tosse noturna",
+      "tosse persistente",
+      "tosse produtiva",
+      "tosse que piora ao deitar",
+      "tosse seca",
+      "tosse seca persistente",
+      "tremor",
+      "tremor de ação",
+      "tremor de repouso",
+      "tremor essencial",
+      "tremor por hipoglicemia",
+      "tremor que melhora com repouso",
+      "tremor que piora com estresse",
+      "tremores",
+      "trombose venosa profunda",
+      "unhas fracas",
+      "unhas quebradiças",
+      "urgência fecal",
+      "urgência urinária",
+      "urina com cheiro forte",
+      "urina com espuma",
+      "urina com odor forte",
+      "urina escura",
+      "urina turva",
+      "urticária",
+      "uveíte",
+      "varicocele",
+      "varizes",
+      "veias do pescoço dilatadas",
+      "veias varicosas",
+      "vermelhidão",
+      "vermelhidão com calor local",
+      "vertigem",
+      "vesículas",
+      "vesículas em faixa",
+      "visão de halos",
+      "visão dupla",
+      "visão em túnel",
+      "visão embaçada",
+      "visão turva",
+      "vitiligo",
+      "vontade frequente de urinar à noite",
+      "voz mais grave que o habitual",
+      "vômito",
+      "vômito com sangue",
+      "vômito de cor escura",
+      "vômito em jato",
+      "vômito persistente",
+      "xerostomia",
+      "zumbido",
+      "íngua",
+      "ínguas dolorosas na virilha",
+      "ínguas dolorosas no pescoço",
+      "úlcera de córnea",
+      "úlceras",
+      "úlceras orais"
+    ],
+    "mentais": [
+      "abandono de atividades importantes por causa do uso",
+      "abstinência",
+      "aceleração do pensamento",
+      "acordar muito antes do horário desejado",
+      "acumulação compulsiva",
+      "afeto inadequado",
+      "afeto lábil",
+      "afeto plano",
+      "afeto pueril",
+      "agitação",
+      "agitação interna constante",
+      "agorafobia",
+      "agressividade",
+      "alexitimia",
+      "alteração de comportamento",
+      "alteração do apetite",
+      "altos e baixos",
+      "alucinação",
+      "alucinação auditiva",
+      "alucinação gustativa",
+      "alucinação olfativa",
+      "alucinação tátil",
+      "alucinação visual",
+      "alucinações hipnagógicas",
+      "alucinações hipnopômpicas",
+      "amnésia",
+      "amnésia anterógrada",
+      "amnésia dissociativa",
+      "amnésia retrógrada",
+      "anedonia",
+      "anedonia sexual",
+      "angústia",
+      "ansiedade",
+      "ansiedade existencial",
+      "apatia",
+      "apego ansioso",
+      "apego evitativo",
+      "apneia do sono",
+      "ataque de pânico",
+      "aumento da energia",
+      "aumento da libido",
+      "aumento do apetite",
+      "ausência de remorso",
+      "autocrítica excessiva",
+      "autoestima inflada",
+      "automutilação",
+      "avolição",
+      "baixa autoestima",
+      "baixa realização profissional",
+      "balançar o corpo",
+      "bater as mãos",
+      "bloqueio do pensamento",
+      "bradipsiquia",
+      "bruxismo",
+      "busca excessiva de informações",
+      "busca repetida de exames médicos",
+      "cataplexia",
+      "catastrofização",
+      "catatonia",
+      "checagem repetida de portas e janelas",
+      "choro frequente",
+      "choro fácil",
+      "choro sem motivo aparente",
+      "ciclotimia",
+      "cinismo",
+      "circunstancialidade",
+      "ciúme patológico",
+      "claustrofobia",
+      "cleptomanía",
+      "colecionismo patológico",
+      "comer escondido",
+      "comer rapidamente até sentir desconforto",
+      "comportamento alimentar restritivo",
+      "comportamento autolesivo",
+      "comportamento de risco",
+      "comportamento manipulador",
+      "comportamento repetitivo",
+      "comportamento sexual de risco",
+      "compulsão",
+      "compulsão alimentar",
+      "compulsão por substância",
+      "confabulação",
+      "confusão mental",
+      "congelamento emocional",
+      "consumo para evitar abstinência",
+      "contagem compulsiva",
+      "contagem obsessiva de calorias",
+      "crença de que pensamentos estão sendo controlados",
+      "culpa",
+      "culpa excessiva",
+      "cutting",
+      "delirium",
+      "delírio",
+      "delírio de ciúmes",
+      "delírio de controle",
+      "delírio de grandeza",
+      "delírio de referência",
+      "delírio persecutório",
+      "delírio somático",
+      "dependência de internet",
+      "dependência de jogos",
+      "dependência física",
+      "dependência psicológica",
+      "depressão",
+      "desamparo",
+      "desatenção",
+      "descarrilamento",
+      "desconfiança",
+      "desconfiança crônica",
+      "desconforto com mudanças inesperadas",
+      "desejo de morrer",
+      "desesperança",
+      "desinibição",
+      "desmotivação",
+      "desorganização",
+      "desorganização do pensamento",
+      "desorientação",
+      "desorientação espacial",
+      "desorientação temporal",
+      "despersonalização",
+      "despertar confusional",
+      "despertar noturno",
+      "despertar precoce",
+      "despertar várias vezes durante a noite",
+      "desrealização",
+      "desânimo",
+      "dificuldade de aceitação",
+      "dificuldade de compreensão de metáforas",
+      "dificuldade de comunicação social",
+      "dificuldade de concentração",
+      "dificuldade de contato visual",
+      "dificuldade de planejamento",
+      "dificuldade de regulação emocional",
+      "dificuldade de relacionamento",
+      "dificuldade de tomada de decisão",
+      "dificuldade em sentir emoções",
+      "dificuldade em terminar tarefas",
+      "dificuldade para confiar nas pessoas após trauma",
+      "dificuldade para dormir",
+      "dificuldade para entender expressões faciais",
+      "dificuldade para manter empregos ou relacionamentos",
+      "dificuldade para manter o foco em tarefas longas",
+      "dificuldade para manter o sono a noite toda",
+      "dificuldade para pegar no sono",
+      "dificuldade para reconhecer as próprias emoções",
+      "dificuldade para seguir instruções de várias etapas",
+      "dificuldade para sentir alegria",
+      "diminuição da libido",
+      "diminuição da necessidade de sono",
+      "discurso desorganizado",
+      "discurso difícil de acompanhar",
+      "disfunção executiva",
+      "distorção da imagem corporal",
+      "distraibilidade",
+      "distração",
+      "déficit de memória de trabalho",
+      "ecolalia",
+      "ecopraxia",
+      "embotamento afetivo",
+      "embotamento emocional",
+      "entorpecimento emocional",
+      "esgotamento por estímulos",
+      "esquecimento",
+      "esquecimento frequente de compromissos",
+      "estereotipias",
+      "estereotipias motoras",
+      "estranhamento",
+      "estupor catatônico",
+      "euforia",
+      "evitação",
+      "evitação de lugares com muita gente",
+      "evitação de lugares que lembram o trauma",
+      "evitação de situações sociais",
+      "evitação social",
+      "exaltação do humor",
+      "exaustão emocional",
+      "exercício excessivo",
+      "exercício físico exagerado para compensar a alimentação",
+      "fadiga diurna",
+      "fala monótona e sem emoção",
+      "fala repetitiva sobre um único assunto de interesse",
+      "falta de apetite",
+      "falta de concentração",
+      "falta de empatia aparente",
+      "falta de esperança no futuro",
+      "falta de habilidades sociais",
+      "falta de prazer",
+      "fissura",
+      "flashbacks",
+      "flexibilidade cérea",
+      "fobia",
+      "fobia específica",
+      "fobia social",
+      "fuga de ideias",
+      "fuga dissociativa",
+      "fúria",
+      "gastos excessivos",
+      "girar objetos",
+      "grandiosidade",
+      "hiperatividade",
+      "hipersensibilidade sensorial",
+      "hipersexualidade",
+      "hipersonia",
+      "hipervigilância",
+      "hipomania",
+      "hipossensibilidade sensorial",
+      "hostilidade",
+      "ideação delirante",
+      "ideação paranoide",
+      "ideação suicida",
+      "impulsividade",
+      "impulsividade em gastos ou decisões",
+      "incoerência",
+      "incongruência afetiva",
+      "indução de vômito após comer",
+      "ingestão compulsiva de água",
+      "ingestão de substâncias não alimentares",
+      "inquietação",
+      "inquietação motora constante",
+      "insatisfação corporal",
+      "insegurança",
+      "instabilidade emocional",
+      "instabilidade na identidade",
+      "insônia",
+      "insônia de manutenção",
+      "insônia inicial",
+      "interesses restritos e intensos",
+      "interpretação literal da linguagem",
+      "interrupção frequente de outras pessoas ao falar",
+      "intoxicação",
+      "irritabilidade",
+      "irritabilidade fácil",
+      "irritabilidade quando o efeito da substância passa",
+      "isolamento progressivo",
+      "isolamento social",
+      "jogo patológico",
+      "labilidade emocional",
+      "lacunas de memória sobre períodos do dia",
+      "lavagem excessiva",
+      "lembranças intrusivas de um evento traumático",
+      "lentidão cognitiva",
+      "lentidão para pensar e agir",
+      "logorréia",
+      "loquacidade",
+      "maneirismos",
+      "mania",
+      "medo",
+      "medo constante de adoecer gravemente",
+      "medo de abandono",
+      "medo de contaminação",
+      "medo de dormir",
+      "medo de engordar",
+      "medo de enlouquecer",
+      "medo de interações sociais",
+      "medo de morrer",
+      "medo de perder o controle",
+      "medo intenso de ganhar peso",
+      "medo intenso de ser abandonado",
+      "medo irracional",
+      "meltdown",
+      "mentira recorrente",
+      "mioclonias noturnas",
+      "mudanças bruscas de humor em horas",
+      "mudanças de humor",
+      "mutismo",
+      "mutismo seletivo",
+      "narcolepsia",
+      "necessidade de aumentar a dose para sentir o mesmo efeito",
+      "necessidade de fuga em ambientes fechados",
+      "negativismo",
+      "negação do baixo peso corporal",
+      "negação do problema",
+      "negligência com a higiene pessoal",
+      "neologismos",
+      "nervosismo",
+      "obnubilação",
+      "obsessão",
+      "ordenação compulsiva",
+      "ortorexia",
+      "oscilação de humor",
+      "ouvir vozes que comentam as próprias ações",
+      "palilalia",
+      "paralisia do sono",
+      "paranoia",
+      "pensamento abstracto prejudicado",
+      "pensamento acelerado",
+      "pensamento concreto",
+      "pensamento desorganizado",
+      "pensamentos catastróficos repetitivos",
+      "pensamentos de morte",
+      "pensamentos intrusivos",
+      "pensamentos negativos recorrentes",
+      "pensamentos repetitivos",
+      "perda de interesse",
+      "perda de interesse em atividades antes prazerosas",
+      "perda de memória",
+      "perfeccionismo",
+      "pernas inquietas",
+      "perseveração",
+      "pesadelos",
+      "pesadelos relacionados a um trauma",
+      "pica",
+      "picacismo",
+      "piromania",
+      "planejamento suicida",
+      "possessividade excessiva",
+      "postura bizarra",
+      "potomanía",
+      "preferência por rotinas rígidas",
+      "preocupação com peso",
+      "preocupação constante com o peso",
+      "preocupação difícil de controlar",
+      "preocupação excessiva",
+      "preocupação excessiva com a saúde",
+      "preocupação excessiva com alimentação saudável",
+      "pressão para falar",
+      "procrastinação",
+      "purgativo",
+      "pânico",
+      "raiva",
+      "raiva intensa",
+      "recaída frequente",
+      "relacionamentos instáveis",
+      "relacionamentos que alternam entre idealização e desvalorização",
+      "remorso",
+      "resistência a mudanças",
+      "resposta de sobressalto",
+      "restrição alimentar",
+      "retraimento social",
+      "revivência de trauma",
+      "rigidez de rotina",
+      "rituais",
+      "rituais compulsivos",
+      "ronco",
+      "ruminação de alimentos",
+      "salada de palavras",
+      "saudade intensa",
+      "seletividade alimentar extrema",
+      "sensação crônica de vazio",
+      "sensação de assistir a própria vida de fora",
+      "sensação de catástrofe iminente",
+      "sensação de dormência emocional",
+      "sensação de estar fora do corpo",
+      "sensação de estar no fundo do poço",
+      "sensação de estar sempre em alerta",
+      "sensação de estar sendo perseguido",
+      "sensação de irrealidade",
+      "sensação de não valer nada",
+      "sensação de ser outra pessoa",
+      "sensação de sono não reparador",
+      "sensação de vazio constante",
+      "sentimento de inadequação",
+      "sentimento de inferioridade",
+      "sentir-se como pessoas diferentes em momentos diferentes",
+      "shutdown",
+      "sobressalto exagerado a ruídos",
+      "sonambulismo",
+      "sonhos vívidos e perturbadores",
+      "sono entrecortado",
+      "sono excessivo",
+      "sono não reparador",
+      "sonolência excessiva",
+      "sudorese por abstinência",
+      "suspeita",
+      "síndrome das pernas inquietas",
+      "síndrome de abstinência",
+      "tangencialidade",
+      "taquilalia",
+      "tempo excessivo gasto obtendo a substância",
+      "tendência a culpar os outros",
+      "tensão",
+      "tensão antes do ato",
+      "tensão muscular",
+      "tensão muscular constante",
+      "tentativa de suicídio",
+      "tentativas frustradas de reduzir o uso",
+      "terror noturno",
+      "timidez excessiva",
+      "tolerância aumentada",
+      "torpor",
+      "transtorno de evitação alimentar",
+      "transtorno dissociativo de identidade",
+      "tremores por abstinência",
+      "tristeza",
+      "tristeza profunda",
+      "tristeza que persiste por semanas",
+      "uso compulsivo de substância",
+      "uso contínuo mesmo sabendo dos danos causados",
+      "uso de laxantes",
+      "uso de laxantes para controlar o peso",
+      "vazio existencial",
+      "verborragia",
+      "vergonha",
+      "vergonha excessiva",
+      "verificação repetitiva",
+      "vozes de comando",
+      "vozes internas conflitantes",
+      "vício em redes sociais",
+      "vômito autoinduzido"
+    ]
+  },
+  "doencas": {
+    "fisicas": [
+      {
+        "doenca": "COVID-19",
+        "tipo": "fisico",
+        "descricao": "Doença infecciosa causada pelo coronavírus SARS-CoV-2, que pode variar de casos assintomáticos a pneumonia grave e morte.",
+        "tratamento": "Isolamento, repouso, hidratação, medicamentos para sintomas. Casos graves requerem hospitalização, oxigenoterapia e corticoides.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "febre",
+            "peso": 1.5
+          },
+          {
+            "s": "tosse seca",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "falta de ar",
+            "peso": 1.4
+          },
+          {
+            "s": "perda de olfato",
+            "peso": 1.2
+          },
+          {
+            "s": "perda de paladar",
+            "peso": 1.2
+          },
+          {
+            "s": "dor de cabeça",
+            "peso": 1.0
+          },
+          {
+            "s": "dor de garganta",
+            "peso": 1.0
+          },
+          {
+            "s": "congestão nasal",
+            "peso": 0.9
+          },
+          {
+            "s": "náusea",
+            "peso": 0.9
+          },
+          {
+            "s": "diarreia",
+            "peso": 0.8
+          },
+          {
+            "s": "mialgia",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": []
+        }
+      },
+      {
+        "doenca": "Dengue",
+        "tipo": "fisico",
+        "descricao": "Doença viral transmitida pelo mosquito Aedes aegypti, caracterizada por febre alta e dores intensas. Pode evoluir para formas graves com hemorragia.",
+        "tratamento": "Repouso, hidratação intensa (60-80ml/kg/dia), paracetamol para dor e febre. Evitar AAS e anti-inflamatórios.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "febre alta",
+            "peso": 1.6
+          },
+          {
+            "s": "dor de cabeça",
+            "peso": 1.4
+          },
+          {
+            "s": "dor retro-orbital",
+            "peso": 1.3
+          },
+          {
+            "s": "mialgia",
+            "peso": 1.3
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.3
+          },
+          {
+            "s": "náusea",
+            "peso": 1.0
+          },
+          {
+            "s": "vômito",
+            "peso": 1.0
+          },
+          {
+            "s": "exantema",
+            "peso": 0.9
+          },
+          {
+            "s": "petéquias",
+            "peso": 1.1
+          },
+          {
+            "s": "prostração",
+            "peso": 1.2
+          },
+          {
+            "s": "dor abdominal",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "febre alta"
+          ]
+        }
+      },
+      {
+        "doenca": "Hipertensão Arterial Sistêmica",
+        "tipo": "fisico",
+        "descricao": "Pressão arterial persistentemente elevada (≥140/90 mmHg), principal fator de risco para doenças cardiovasculares, AVC e insuficiência renal.",
+        "tratamento": "Mudanças no estilo de vida (dieta hipossódica, exercícios), anti-hipertensivos (IECA, BRA, diuréticos, BCC).",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor de cabeça",
+            "peso": 1.1
+          },
+          {
+            "s": "tontura",
+            "peso": 1.0
+          },
+          {
+            "s": "zumbido",
+            "peso": 0.9
+          },
+          {
+            "s": "visão turva",
+            "peso": 1.0
+          },
+          {
+            "s": "palpitação",
+            "peso": 1.0
+          },
+          {
+            "s": "epistaxe",
+            "peso": 0.8
+          },
+          {
+            "s": "cansaço",
+            "peso": 0.9
+          },
+          {
+            "s": "dor no peito",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": []
+        }
+      },
+      {
+        "doenca": "Diabetes Mellitus Tipo 2",
+        "tipo": "fisico",
+        "descricao": "Distúrbio metabólico caracterizado por hiperglicemia crônica devido à resistência à insulina e deficiência relativa de insulina.",
+        "tratamento": "Dieta controlada, exercícios físicos, metformina, sulfonilureias, inibidores de SGLT2, agonistas de GLP-1, insulina.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "polidipsia",
+            "peso": 1.4
+          },
+          {
+            "s": "poliúria",
+            "peso": 1.4
+          },
+          {
+            "s": "polifagia",
+            "peso": 1.1
+          },
+          {
+            "s": "perda de peso",
+            "peso": 1.2
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.2
+          },
+          {
+            "s": "visão turva",
+            "peso": 1.1
+          },
+          {
+            "s": "parestesia",
+            "peso": 1.1
+          },
+          {
+            "s": "formigamento",
+            "peso": 1.0
+          },
+          {
+            "s": "cicatrização lenta",
+            "peso": 1.2
+          },
+          {
+            "s": "infecções recorrentes",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "polidipsia",
+            "poliúria"
+          ]
+        }
+      },
+      {
+        "doenca": "Asma Brônquica",
+        "tipo": "fisico",
+        "descricao": "Doença inflamatória crônica das vias aéreas, causando hiper-reatividade brônquica e episódios recorrentes de obstrução reversível.",
+        "tratamento": "Broncodilatadores de curta e longa duração, corticoides inalatórios, antileucotrienos, evitar gatilhos alérgicos.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "chiado no peito",
+            "peso": 1.5
+          },
+          {
+            "s": "falta de ar",
+            "peso": 1.5
+          },
+          {
+            "s": "tosse seca",
+            "peso": 1.3
+          },
+          {
+            "s": "opressão torácica",
+            "peso": 1.3
+          },
+          {
+            "s": "dispneia",
+            "peso": 1.4
+          },
+          {
+            "s": "tosse noturna",
+            "peso": 1.2
+          },
+          {
+            "s": "sibilos",
+            "peso": 1.3
+          },
+          {
+            "s": "despertar noturno",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "chiado no peito",
+            "falta de ar"
+          ]
+        }
+      },
+      {
+        "doenca": "Pneumonia",
+        "tipo": "fisico",
+        "descricao": "Infecção que inflama os alvéolos pulmonares, podendo ser causada por bactérias (Streptococcus pneumoniae), vírus ou fungos.",
+        "tratamento": "Antibióticos (se bacteriana), repouso, hidratação, oxigenoterapia em casos graves, fisioterapia respiratória.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "febre alta",
+            "peso": 1.5
+          },
+          {
+            "s": "tosse produtiva",
+            "peso": 1.4
+          },
+          {
+            "s": "falta de ar",
+            "peso": 1.5
+          },
+          {
+            "s": "dor torácica",
+            "peso": 1.3
+          },
+          {
+            "s": "calafrios",
+            "peso": 1.2
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.2
+          },
+          {
+            "s": "expectoração purulenta",
+            "peso": 1.4
+          },
+          {
+            "s": "taquipneia",
+            "peso": 1.2
+          },
+          {
+            "s": "cianose",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "febre alta",
+            "tosse produtiva"
+          ]
+        }
+      },
+      {
+        "doenca": "Gripe (Influenza)",
+        "tipo": "fisico",
+        "descricao": "Infecção viral aguda do trato respiratório causada pelo vírus Influenza, com surtos sazonais.",
+        "tratamento": "Repouso, hidratação, analgésicos, antitérmicos. Oseltamivir em casos selecionados nas primeiras 48h.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "febre alta",
+            "peso": 1.5
+          },
+          {
+            "s": "calafrios",
+            "peso": 1.3
+          },
+          {
+            "s": "tosse seca",
+            "peso": 1.3
+          },
+          {
+            "s": "dor de garganta",
+            "peso": 1.2
+          },
+          {
+            "s": "mialgia",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "cefaleia",
+            "peso": 1.2
+          },
+          {
+            "s": "corrimento nasal",
+            "peso": 1.1
+          },
+          {
+            "s": "congestão nasal",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "febre alta"
+          ]
+        }
+      },
+      {
+        "doenca": "Resfriado Comum",
+        "tipo": "fisico",
+        "descricao": "Infecção viral leve das vias aéreas superiores, geralmente causada por rinovírus.",
+        "tratamento": "Repouso, hidratação, analgésicos leves, descongestionantes nasais.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "corrimento nasal",
+            "peso": 1.4
+          },
+          {
+            "s": "congestão nasal",
+            "peso": 1.3
+          },
+          {
+            "s": "espirros",
+            "peso": 1.3
+          },
+          {
+            "s": "dor de garganta",
+            "peso": 1.2
+          },
+          {
+            "s": "tosse",
+            "peso": 1.1
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 1.0
+          },
+          {
+            "s": "febre baixa",
+            "peso": 0.8
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "corrimento nasal"
+          ]
+        }
+      },
+      {
+        "doenca": "Gastrite",
+        "tipo": "fisico",
+        "descricao": "Inflamação da mucosa gástrica, podendo ser aguda ou crônica. Frequentemente associada a H. pylori, AINEs ou álcool.",
+        "tratamento": "Inibidores de bomba de prótons (omeprazol), antiácidos, dieta leve, evitar álcool, tabaco e AINEs. Erradicar H. pylori se presente.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "dor abdominal",
+            "peso": 1.4
+          },
+          {
+            "s": "queimação no estômago",
+            "peso": 1.3
+          },
+          {
+            "s": "azia",
+            "peso": 1.3
+          },
+          {
+            "s": "náusea",
+            "peso": 1.1
+          },
+          {
+            "s": "vômito",
+            "peso": 1.0
+          },
+          {
+            "s": "empachamento",
+            "peso": 1.1
+          },
+          {
+            "s": "eructação",
+            "peso": 0.9
+          },
+          {
+            "s": "inchaço abdominal",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "dor abdominal"
+          ]
+        }
+      },
+      {
+        "doenca": "Doença do Refluxo Gastroesofágico",
+        "tipo": "fisico",
+        "descricao": "Retorno do conteúdo gástrico para o esôfago, causando sintomas como azia e regurgitação.",
+        "tratamento": "Inibidores de bomba de prótons, antiácidos, mudanças dietéticas, elevação da cabeceira da cama, evitar refeições antes de deitar.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "azia",
+            "peso": 1.5
+          },
+          {
+            "s": "queimação no peito",
+            "peso": 1.4
+          },
+          {
+            "s": "regurgitação",
+            "peso": 1.4
+          },
+          {
+            "s": "gosto amargo na boca",
+            "peso": 1.2
+          },
+          {
+            "s": "tosse seca",
+            "peso": 1.1
+          },
+          {
+            "s": "rouquidão",
+            "peso": 1.0
+          },
+          {
+            "s": "pigarro",
+            "peso": 1.0
+          },
+          {
+            "s": "dor torácica",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "azia"
+          ]
+        }
+      },
+      {
+        "doenca": "Síndrome do Intestino Irritável",
+        "tipo": "fisico",
+        "descricao": "Distúrbio funcional do trato gastrointestinal caracterizado por dor abdominal e alterações do hábito intestinal.",
+        "tratamento": "Dieta pobre em FODMAPs, fibras solúveis, antiespasmódicos, probióticos, manejo do estresse.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor abdominal",
+            "peso": 1.4
+          },
+          {
+            "s": "cólica abdominal",
+            "peso": 1.3
+          },
+          {
+            "s": "inchaço abdominal",
+            "peso": 1.3
+          },
+          {
+            "s": "diarreia",
+            "peso": 1.2
+          },
+          {
+            "s": "constipação",
+            "peso": 1.2
+          },
+          {
+            "s": "alternância diarreia-constipação",
+            "peso": 1.1
+          },
+          {
+            "s": "flatulência",
+            "peso": 1.1
+          },
+          {
+            "s": "muco nas fezes",
+            "peso": 0.9
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dor abdominal"
+          ]
+        }
+      },
+      {
+        "doenca": "Artrite Reumatoide",
+        "tipo": "fisico",
+        "descricao": "Doença autoimune crônica que afeta principalmente as articulações, causando inflamação, dor e deformidade progressiva.",
+        "tratamento": "DMARDs (metotrexato), biológicos, anti-inflamatórios, corticoides, fisioterapia, exercícios.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "artralgia",
+            "peso": 1.5
+          },
+          {
+            "s": "inchaço articular",
+            "peso": 1.4
+          },
+          {
+            "s": "rigidez matinal",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.2
+          },
+          {
+            "s": "febre baixa",
+            "peso": 1.0
+          },
+          {
+            "s": "deformidade articular",
+            "peso": 1.3
+          },
+          {
+            "s": "nódulos reumatoides",
+            "peso": 1.2
+          },
+          {
+            "s": "simetria articular",
+            "peso": 1.2
+          },
+          {
+            "s": "limitação de movimento",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "artralgia",
+            "rigidez matinal"
+          ]
+        }
+      },
+      {
+        "doenca": "Osteoartrite",
+        "tipo": "fisico",
+        "descricao": "Doença degenerativa articular caracterizada pelo desgaste da cartilagem, mais comum em idosos.",
+        "tratamento": "Analgésicos, anti-inflamatórios, fisioterapia, exercícios de fortalecimento, perda de peso, prótese articular em casos avançados.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor articular",
+            "peso": 1.5
+          },
+          {
+            "s": "rigidez articular",
+            "peso": 1.3
+          },
+          {
+            "s": "crepitação",
+            "peso": 1.2
+          },
+          {
+            "s": "limitação de movimento",
+            "peso": 1.3
+          },
+          {
+            "s": "inchaço articular",
+            "peso": 1.1
+          },
+          {
+            "s": "piora com atividade",
+            "peso": 1.2
+          },
+          {
+            "s": "deformidade articular",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "dor articular"
+          ]
+        }
+      },
+      {
+        "doenca": "Anemia Ferropriva",
+        "tipo": "fisico",
+        "descricao": "Deficiência de ferro no organismo, levando à redução da síntese de hemoglobina e anemia microcítica hipocrômica.",
+        "tratamento": "Suplementação de ferro oral (sulfato ferroso), dieta rica em ferro, tratar causa da perda de sangue (menorragia, úlceras).",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "fadiga",
+            "peso": 1.5
+          },
+          {
+            "s": "palidez",
+            "peso": 1.4
+          },
+          {
+            "s": "fraqueza",
+            "peso": 1.3
+          },
+          {
+            "s": "tontura",
+            "peso": 1.2
+          },
+          {
+            "s": "falta de ar",
+            "peso": 1.2
+          },
+          {
+            "s": "taquicardia",
+            "peso": 1.1
+          },
+          {
+            "s": "unhas quebradiças",
+            "peso": 1.0
+          },
+          {
+            "s": "pica",
+            "peso": 1.1
+          },
+          {
+            "s": "cefaleia",
+            "peso": 1.0
+          },
+          {
+            "s": "palpitação",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "fadiga",
+            "palidez"
+          ]
+        }
+      },
+      {
+        "doenca": "Infecção Urinária",
+        "tipo": "fisico",
+        "descricao": "Infecção bacteriana do trato urinário (cistite, uretrite, pielonefrite), mais comum em mulheres.",
+        "tratamento": "Antibióticos (nitrofurantoína, sulfametoxazol-trimetoprim, ciprofloxacino), hidratação, analgésicos urinários.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "disúria",
+            "peso": 1.5
+          },
+          {
+            "s": "polaciúria",
+            "peso": 1.4
+          },
+          {
+            "s": "urgência urinária",
+            "peso": 1.4
+          },
+          {
+            "s": "dor suprapúbica",
+            "peso": 1.2
+          },
+          {
+            "s": "urina turva",
+            "peso": 1.1
+          },
+          {
+            "s": "urina com odor forte",
+            "peso": 1.0
+          },
+          {
+            "s": "hematúria",
+            "peso": 1.0
+          },
+          {
+            "s": "febre",
+            "peso": 0.8
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "disúria"
+          ]
+        }
+      },
+      {
+        "doenca": "Cálculo Renal",
+        "tipo": "fisico",
+        "descricao": "Formação de cálculos no sistema urinário, podendo causar obstrução e dor intensa (cólica nefrética).",
+        "tratamento": "Analgésicos potentes, hidratação, anti-inflamatórios. Litotripsia ou cirurgia para cálculos maiores.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor lombar intensa",
+            "peso": 1.6
+          },
+          {
+            "s": "dor em cólica",
+            "peso": 1.5
+          },
+          {
+            "s": "irradiação para virilha",
+            "peso": 1.4
+          },
+          {
+            "s": "hematúria",
+            "peso": 1.3
+          },
+          {
+            "s": "náusea",
+            "peso": 1.2
+          },
+          {
+            "s": "vômito",
+            "peso": 1.2
+          },
+          {
+            "s": "disúria",
+            "peso": 1.1
+          },
+          {
+            "s": "sudorese",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dor lombar intensa"
+          ]
+        }
+      },
+      {
+        "doenca": "Conjuntivite",
+        "tipo": "fisico",
+        "descricao": "Inflamação da conjuntiva ocular, podendo ser viral, bacteriana ou alérgica.",
+        "tratamento": "Compressas frias, lágrimas artificiais, colírios antibióticos (se bacteriana), anti-histamínicos (se alérgica).",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "olhos vermelhos",
+            "peso": 1.5
+          },
+          {
+            "s": "prurido ocular",
+            "peso": 1.3
+          },
+          {
+            "s": "lacrimejamento",
+            "peso": 1.3
+          },
+          {
+            "s": "secreção ocular",
+            "peso": 1.4
+          },
+          {
+            "s": "fotofobia",
+            "peso": 1.1
+          },
+          {
+            "s": "sensação de areia",
+            "peso": 1.2
+          },
+          {
+            "s": "edema palpebral",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "olhos vermelhos"
+          ]
+        }
+      },
+      {
+        "doenca": "Otite Média",
+        "tipo": "fisico",
+        "descricao": "Infecção do ouvido médio, comum em crianças, geralmente após infecções respiratórias.",
+        "tratamento": "Analgésicos, antibióticos em casos selecionados, observação em casos leves.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "otalgia",
+            "peso": 1.5
+          },
+          {
+            "s": "febre",
+            "peso": 1.2
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.1
+          },
+          {
+            "s": "otorreia",
+            "peso": 1.2
+          },
+          {
+            "s": "hipoacusia",
+            "peso": 1.1
+          },
+          {
+            "s": "sensação de ouvido tampado",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "otalgia"
+          ]
+        }
+      },
+      {
+        "doenca": "Labirintite",
+        "tipo": "fisico",
+        "descricao": "Inflamação do labirinto, estrutura do ouvido interno responsável pelo equilíbrio e audição.",
+        "tratamento": "Antivertiginosos (dimenidrinato, betaistina), repouso, hidratação, antieméticos.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "vertigem",
+            "peso": 1.6
+          },
+          {
+            "s": "tontura",
+            "peso": 1.5
+          },
+          {
+            "s": "náusea",
+            "peso": 1.3
+          },
+          {
+            "s": "vômito",
+            "peso": 1.2
+          },
+          {
+            "s": "zumbido",
+            "peso": 1.2
+          },
+          {
+            "s": "hipoacusia",
+            "peso": 1.1
+          },
+          {
+            "s": "desequilíbrio",
+            "peso": 1.4
+          },
+          {
+            "s": "nistagmo",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "vertigem"
+          ]
+        }
+      },
+      {
+        "doenca": "Sinusite",
+        "tipo": "fisico",
+        "descricao": "Inflamação dos seios paranasais, geralmente secundária a infecções virais ou alérgicas.",
+        "tratamento": "Lavagem nasal com soro fisiológico, descongestionantes, analgésicos, antibióticos se bacteriana persistente.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "dor facial",
+            "peso": 1.4
+          },
+          {
+            "s": "congestão nasal",
+            "peso": 1.4
+          },
+          {
+            "s": "secreção nasal purulenta",
+            "peso": 1.3
+          },
+          {
+            "s": "cefaleia",
+            "peso": 1.2
+          },
+          {
+            "s": "dor de dente",
+            "peso": 1.0
+          },
+          {
+            "s": "febre",
+            "peso": 0.9
+          },
+          {
+            "s": "tosse",
+            "peso": 1.0
+          },
+          {
+            "s": "halitose",
+            "peso": 0.8
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "congestão nasal",
+            "dor facial"
+          ]
+        }
+      },
+      {
+        "doenca": "Rinite Alérgica",
+        "tipo": "fisico",
+        "descricao": "Inflamação da mucosa nasal desencadeada por alérgenos (ácaros, pólen, pelos de animais).",
+        "tratamento": "Anti-histamínicos orais ou nasais, corticoides nasais, evitar alérgenos, imunoterapia.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "espirros",
+            "peso": 1.5
+          },
+          {
+            "s": "corrimento nasal",
+            "peso": 1.4
+          },
+          {
+            "s": "congestão nasal",
+            "peso": 1.3
+          },
+          {
+            "s": "prurido nasal",
+            "peso": 1.4
+          },
+          {
+            "s": "prurido ocular",
+            "peso": 1.2
+          },
+          {
+            "s": "lacrimejamento",
+            "peso": 1.1
+          },
+          {
+            "s": "pigarro",
+            "peso": 0.9
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "espirros",
+            "corrimento nasal"
+          ]
+        }
+      },
+      {
+        "doenca": "Enxaqueca",
+        "tipo": "fisico",
+        "descricao": "Cefaleia primária caracterizada por crises recorrentes de dor pulsátil, geralmente unilateral, associada a náuseas e fotofobia.",
+        "tratamento": "Analgésicos, triptanos para crises agudas. Prevenção com betabloqueadores, anticonvulsivantes, toxina botulínica.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "cefaleia latejante",
+            "peso": 1.5
+          },
+          {
+            "s": "dor unilateral",
+            "peso": 1.4
+          },
+          {
+            "s": "náusea",
+            "peso": 1.3
+          },
+          {
+            "s": "vômito",
+            "peso": 1.2
+          },
+          {
+            "s": "fotofobia",
+            "peso": 1.3
+          },
+          {
+            "s": "fonofobia",
+            "peso": 1.2
+          },
+          {
+            "s": "aura visual",
+            "peso": 1.2
+          },
+          {
+            "s": "piora com atividade",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "cefaleia latejante"
+          ]
+        }
+      },
+      {
+        "doenca": "Apendicite Aguda",
+        "tipo": "fisico",
+        "descricao": "Inflamação aguda do apêndice vermiforme, uma emergência cirúrgica comum.",
+        "tratamento": "Apendicectomia (cirurgia para remoção do apêndice), antibióticos.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor abdominal periumbilical",
+            "peso": 1.4
+          },
+          {
+            "s": "migração para fossa ilíaca direita",
+            "peso": 1.5
+          },
+          {
+            "s": "náusea",
+            "peso": 1.2
+          },
+          {
+            "s": "vômito",
+            "peso": 1.1
+          },
+          {
+            "s": "anorexia",
+            "peso": 1.3
+          },
+          {
+            "s": "febre baixa",
+            "peso": 1.1
+          },
+          {
+            "s": "defesa abdominal",
+            "peso": 1.2
+          },
+          {
+            "s": "sinal de Blumberg",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "migração para fossa ilíaca direita"
+          ]
+        }
+      },
+      {
+        "doenca": "Hipotireoidismo",
+        "tipo": "fisico",
+        "descricao": "Diminuição da produção de hormônios tireoidianos (T3 e T4), levando a metabolismo lento.",
+        "tratamento": "Reposição hormonal com levotiroxina sódica diária.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "fadiga",
+            "peso": 1.5
+          },
+          {
+            "s": "ganho de peso",
+            "peso": 1.3
+          },
+          {
+            "s": "intolerância ao frio",
+            "peso": 1.3
+          },
+          {
+            "s": "pele seca",
+            "peso": 1.2
+          },
+          {
+            "s": "constipação",
+            "peso": 1.2
+          },
+          {
+            "s": "depressão",
+            "peso": 1.1
+          },
+          {
+            "s": "bradicardia",
+            "peso": 1.0
+          },
+          {
+            "s": "mixedema",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "fadiga"
+          ]
+        }
+      },
+      {
+        "doenca": "Hipertireoidismo",
+        "tipo": "fisico",
+        "descricao": "Aumento da produção de hormônios tireoidianos, acelerando o metabolismo. A Doença de Graves é a causa mais comum.",
+        "tratamento": "Drogas antitireoidianas (metimazol, propiltiouracil), iodo radioativo, cirurgia.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "perda de peso",
+            "peso": 1.4
+          },
+          {
+            "s": "taquicardia",
+            "peso": 1.3
+          },
+          {
+            "s": "palpitação",
+            "peso": 1.3
+          },
+          {
+            "s": "intolerância ao calor",
+            "peso": 1.3
+          },
+          {
+            "s": "sudorese",
+            "peso": 1.2
+          },
+          {
+            "s": "tremores",
+            "peso": 1.2
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          },
+          {
+            "s": "exoftalmia",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "perda de peso",
+            "taquicardia"
+          ]
+        }
+      },
+      {
+        "doenca": "Infarto Agudo do Miocárdio",
+        "tipo": "fisico",
+        "descricao": "Necrose do músculo cardíaco por obstrução aguda da artéria coronária. Emergência médica.",
+        "tratamento": "Angioplastia primária, trombólise, antiagregantes plaquetários, betabloqueadores, IECA, estatinas.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor torácica intensa",
+            "peso": 1.6
+          },
+          {
+            "s": "dor precordial",
+            "peso": 1.5
+          },
+          {
+            "s": "irradiação para braço esquerdo",
+            "peso": 1.4
+          },
+          {
+            "s": "irradiação para mandíbula",
+            "peso": 1.3
+          },
+          {
+            "s": "sudorese fria",
+            "peso": 1.3
+          },
+          {
+            "s": "náusea",
+            "peso": 1.1
+          },
+          {
+            "s": "vômito",
+            "peso": 1.0
+          },
+          {
+            "s": "dispneia",
+            "peso": 1.3
+          },
+          {
+            "s": "palidez",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dor torácica intensa"
+          ]
+        }
+      },
+      {
+        "doenca": "Acidente Vascular Cerebral Isquêmico",
+        "tipo": "fisico",
+        "descricao": "Déficit neurológico súbito por obstrução de vaso cerebral. Emergência médica.",
+        "tratamento": "Trombólise nas primeiras 4,5h, trombectomia mecânica, antiagregantes, controle de fatores de risco.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "fraqueza súbita",
+            "peso": 1.6
+          },
+          {
+            "s": "paralisia facial",
+            "peso": 1.5
+          },
+          {
+            "s": "hemiplegia",
+            "peso": 1.5
+          },
+          {
+            "s": "dificuldade para falar",
+            "peso": 1.5
+          },
+          {
+            "s": "afasia",
+            "peso": 1.4
+          },
+          {
+            "s": "disartria",
+            "peso": 1.3
+          },
+          {
+            "s": "perda visual súbita",
+            "peso": 1.3
+          },
+          {
+            "s": "tontura intensa",
+            "peso": 1.2
+          },
+          {
+            "s": "cefaleia intensa",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "fraqueza súbita"
+          ]
+        }
+      },
+      {
+        "doenca": "Malária",
+        "tipo": "fisico",
+        "descricao": "Doença infecciosa parasitária transmitida pelo mosquito Anopheles fêmea, causada por protozoários do gênero Plasmodium. Endêmica em regiões tropicais.",
+        "tratamento": "Antimaláricos (cloroquina, artemisina, primaquina), hidratação, internação em casos graves.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "febre em picos",
+            "peso": 1.6
+          },
+          {
+            "s": "calafrios com tremores",
+            "peso": 1.5
+          },
+          {
+            "s": "suores profusos após febre",
+            "peso": 1.5
+          },
+          {
+            "s": "febre terçã",
+            "peso": 1.4
+          },
+          {
+            "s": "cefaleia",
+            "peso": 1.3
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "mialgia",
+            "peso": 1.2
+          },
+          {
+            "s": "esplenomegalia por infecção",
+            "peso": 1.2
+          },
+          {
+            "s": "anemia por infecção",
+            "peso": 1.1
+          },
+          {
+            "s": "náusea",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "febre em picos",
+            "calafrios com tremores"
+          ]
+        }
+      },
+      {
+        "doenca": "Zika Vírus",
+        "tipo": "fisico",
+        "descricao": "Infecção viral transmitida pelo Aedes aegypti, associada a síndrome de Guillain-Barré em adultos e microcefalia em bebês de mães infectadas durante a gestação.",
+        "tratamento": "Tratamento sintomático: repouso, hidratação, paracetamol. Não há antiviral específico.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "febre baixa",
+            "peso": 1.4
+          },
+          {
+            "s": "exantema morbiliforme",
+            "peso": 1.5
+          },
+          {
+            "s": "prurido",
+            "peso": 1.4
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.3
+          },
+          {
+            "s": "conjuntivite",
+            "peso": 1.2
+          },
+          {
+            "s": "cefaleia",
+            "peso": 1.1
+          },
+          {
+            "s": "mialgia",
+            "peso": 1.1
+          },
+          {
+            "s": "edema articular",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "exantema morbiliforme"
+          ]
+        }
+      },
+      {
+        "doenca": "Chikungunya",
+        "tipo": "fisico",
+        "descricao": "Doença viral transmitida pelo Aedes aegypti e Aedes albopictus, caracterizada por febre e artralgia intensa e incapacitante.",
+        "tratamento": "Tratamento sintomático: repouso, analgésicos, anti-inflamatórios. Evitar AAS. Fisioterapia para artralgia crônica.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "febre alta",
+            "peso": 1.5
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.6
+          },
+          {
+            "s": "dor articular intensa",
+            "peso": 1.5
+          },
+          {
+            "s": "inchaço articular",
+            "peso": 1.3
+          },
+          {
+            "s": "exantema",
+            "peso": 1.2
+          },
+          {
+            "s": "mialgia",
+            "peso": 1.2
+          },
+          {
+            "s": "cefaleia",
+            "peso": 1.1
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.2
+          },
+          {
+            "s": "rigidez articular",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "febre alta",
+            "artralgia"
+          ]
+        }
+      },
+      {
+        "doenca": "Lúpus Eritematoso Sistêmico",
+        "tipo": "fisico",
+        "descricao": "Doença autoimune crônica que pode afetar múltiplos órgãos: pele, articulações, rins, coração, pulmões e sistema nervoso.",
+        "tratamento": "Hidroxicloroquina, corticoides, imunossupressores (azatioprina, micofenolato), belimumabe. Protetor solar e evitar exposição solar.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "lesão em asa de borboleta",
+            "peso": 1.6
+          },
+          {
+            "s": "fotossensibilidade",
+            "peso": 1.4
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "febre",
+            "peso": 1.2
+          },
+          {
+            "s": "alopecia",
+            "peso": 1.2
+          },
+          {
+            "s": "úlceras orais",
+            "peso": 1.3
+          },
+          {
+            "s": "pleurite",
+            "peso": 1.2
+          },
+          {
+            "s": "proteinúria",
+            "peso": 1.3
+          },
+          {
+            "s": "linfadenopatia",
+            "peso": 1.1
+          },
+          {
+            "s": "fenômeno de Raynaud",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "lesão em asa de borboleta"
+          ]
+        }
+      },
+      {
+        "doenca": "Fibromialgia",
+        "tipo": "fisico",
+        "descricao": "Síndrome de dor crônica e difusa associada a fadiga, distúrbios do sono, dificuldade cognitiva e múltiplos pontos sensíveis ao toque.",
+        "tratamento": "Antidepressivos (duloxetina, amitriptilina), anticonvulsivantes (pregabalina, gabapentina), exercício aeróbico, psicoterapia, fisioterapia.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor crônica difusa",
+            "peso": 1.6
+          },
+          {
+            "s": "hipersensibilidade muscular",
+            "peso": 1.5
+          },
+          {
+            "s": "dor ao toque",
+            "peso": 1.5
+          },
+          {
+            "s": "alodinia",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga crônica inexplicada",
+            "peso": 1.4
+          },
+          {
+            "s": "sono não reparador",
+            "peso": 1.3
+          },
+          {
+            "s": "falta de concentração",
+            "peso": 1.2
+          },
+          {
+            "s": "síndrome das pernas inquietas",
+            "peso": 1.1
+          },
+          {
+            "s": "cefaleia",
+            "peso": 1.1
+          },
+          {
+            "s": "dor abdominal",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "dor crônica difusa",
+            "hipersensibilidade muscular"
+          ]
+        }
+      },
+      {
+        "doenca": "Doença de Parkinson",
+        "tipo": "fisico",
+        "descricao": "Doença neurodegenerativa progressiva que afeta o sistema motor, causada pela perda de neurônios dopaminérgicos na substância negra.",
+        "tratamento": "Levodopa/carbidopa, agonistas dopaminérgicos, inibidores de MAO-B, estimulação cerebral profunda, fisioterapia, fonoaudiologia.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "tremor de repouso",
+            "peso": 1.6
+          },
+          {
+            "s": "rigidez muscular",
+            "peso": 1.5
+          },
+          {
+            "s": "bradicinesia",
+            "peso": 1.5
+          },
+          {
+            "s": "marcha parkinsoniana",
+            "peso": 1.4
+          },
+          {
+            "s": "marcha arrastada",
+            "peso": 1.3
+          },
+          {
+            "s": "postura curvada",
+            "peso": 1.3
+          },
+          {
+            "s": "instabilidade ao andar",
+            "peso": 1.3
+          },
+          {
+            "s": "hipomimia",
+            "peso": 1.2
+          },
+          {
+            "s": "micrografia",
+            "peso": 1.2
+          },
+          {
+            "s": "disfagia",
+            "peso": 1.1
+          },
+          {
+            "s": "disfonia",
+            "peso": 1.0
+          },
+          {
+            "s": "constipação",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "tremor de repouso",
+            "rigidez muscular"
+          ]
+        }
+      },
+      {
+        "doenca": "Esclerose Múltipla",
+        "tipo": "fisico",
+        "descricao": "Doença autoimune desmielinizante do sistema nervoso central, com surtos de déficits neurológicos variados e evolução imprevisível.",
+        "tratamento": "Imunomoduladores (interferon beta, acetato de glatiramer), natalizumabe, ocrelizumabe, corticoides nas crises, reabilitação.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "fraqueza muscular",
+            "peso": 1.5
+          },
+          {
+            "s": "parestesia",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.4
+          },
+          {
+            "s": "visão turva",
+            "peso": 1.3
+          },
+          {
+            "s": "diplopia",
+            "peso": 1.2
+          },
+          {
+            "s": "nistagmo",
+            "peso": 1.2
+          },
+          {
+            "s": "ataxia",
+            "peso": 1.3
+          },
+          {
+            "s": "espasticidade",
+            "peso": 1.3
+          },
+          {
+            "s": "incontinência urinária",
+            "peso": 1.2
+          },
+          {
+            "s": "disfunção erétil",
+            "peso": 1.0
+          },
+          {
+            "s": "dor neuropática",
+            "peso": 1.1
+          },
+          {
+            "s": "sinal de Lhermitte",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "fraqueza muscular",
+            "parestesia"
+          ]
+        }
+      },
+      {
+        "doenca": "Insuficiência Cardíaca Congestiva",
+        "tipo": "fisico",
+        "descricao": "Incapacidade do coração de bombear sangue suficiente para suprir as necessidades do organismo. Pode ser sistólica ou diastólica.",
+        "tratamento": "IECA/BRA, betabloqueadores, diuréticos, espironolactona, sacubitril/valsartana, dispositivos implantáveis, transplante cardíaco em casos refratários.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dispneia",
+            "peso": 1.5
+          },
+          {
+            "s": "ortopneia",
+            "peso": 1.5
+          },
+          {
+            "s": "dispneia paroxística noturna",
+            "peso": 1.4
+          },
+          {
+            "s": "edema de membros inferiores",
+            "peso": 1.5
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "intolerância ao esforço",
+            "peso": 1.4
+          },
+          {
+            "s": "taquicardia",
+            "peso": 1.2
+          },
+          {
+            "s": "derrame pleural",
+            "peso": 1.2
+          },
+          {
+            "s": "ascite",
+            "peso": 1.1
+          },
+          {
+            "s": "hepatomegalia",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dispneia",
+            "edema de membros inferiores"
+          ]
+        }
+      },
+      {
+        "doenca": "DPOC (Doença Pulmonar Obstrutiva Crônica)",
+        "tipo": "fisico",
+        "descricao": "Doença respiratória crônica caracterizada por obstrução progressiva e irreversível do fluxo de ar, associada principalmente ao tabagismo.",
+        "tratamento": "Broncodilatadores inalatórios (LABA, LAMA), corticoides inalatórios, oxigenoterapia domiciliar, reabilitação pulmonar, cessação do tabagismo.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dispneia progressiva",
+            "peso": 1.5
+          },
+          {
+            "s": "tosse crônica",
+            "peso": 1.4
+          },
+          {
+            "s": "tosse produtiva",
+            "peso": 1.3
+          },
+          {
+            "s": "expectoração",
+            "peso": 1.3
+          },
+          {
+            "s": "chiado no peito",
+            "peso": 1.2
+          },
+          {
+            "s": "sibilos",
+            "peso": 1.2
+          },
+          {
+            "s": "intolerância ao esforço",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.2
+          },
+          {
+            "s": "cianose",
+            "peso": 1.0
+          },
+          {
+            "s": "baqueteamento digital",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dispneia progressiva",
+            "tosse crônica"
+          ]
+        }
+      },
+      {
+        "doenca": "Tuberculose Pulmonar",
+        "tipo": "fisico",
+        "descricao": "Doença infecciosa bacteriana causada pelo Mycobacterium tuberculosis, transmitida por via aérea e que afeta principalmente os pulmões.",
+        "tratamento": "Esquema RHZE (rifampicina, isoniazida, pirazinamida, etambutol) por 6 meses. Isolamento respiratório na fase inicial.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "tosse persistente",
+            "peso": 1.5
+          },
+          {
+            "s": "hemoptise",
+            "peso": 1.4
+          },
+          {
+            "s": "suor noturno",
+            "peso": 1.5
+          },
+          {
+            "s": "perda de peso",
+            "peso": 1.4
+          },
+          {
+            "s": "febre vespertina",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "falta de ar",
+            "peso": 1.2
+          },
+          {
+            "s": "anorexia",
+            "peso": 1.2
+          },
+          {
+            "s": "emagrecimento",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "tosse persistente",
+            "suor noturno"
+          ]
+        }
+      },
+      {
+        "doenca": "HIV/AIDS",
+        "tipo": "fisico",
+        "descricao": "Infecção pelo vírus HIV que compromete progressivamente o sistema imunológico, evoluindo para AIDS com infecções oportunistas e neoplasias.",
+        "tratamento": "Terapia antirretroviral (TARV) com combinação de antiretrovirais. Profilaxia e tratamento de infecções oportunistas.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "infecções recorrentes",
+            "peso": 1.5
+          },
+          {
+            "s": "perda de peso",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga crônica inexplicada",
+            "peso": 1.4
+          },
+          {
+            "s": "suor noturno",
+            "peso": 1.3
+          },
+          {
+            "s": "linfadenopatia",
+            "peso": 1.3
+          },
+          {
+            "s": "febre prolongada",
+            "peso": 1.3
+          },
+          {
+            "s": "diarreia crônica",
+            "peso": 1.2
+          },
+          {
+            "s": "candidíase oral",
+            "peso": 1.2
+          },
+          {
+            "s": "herpes recorrente",
+            "peso": 1.1
+          },
+          {
+            "s": "emagrecimento importante",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "infecções recorrentes"
+          ]
+        }
+      },
+      {
+        "doenca": "Hepatite B",
+        "tipo": "fisico",
+        "descricao": "Infecção viral do fígado causada pelo vírus HBV, transmitida por sangue, relação sexual ou da mãe para o filho. Pode cronificar.",
+        "tratamento": "Antivirais (tenofovir, entecavir) na hepatite crônica. Vacinação preventiva. Interferon peguilado em casos selecionados.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "icterícia",
+            "peso": 1.4
+          },
+          {
+            "s": "náusea",
+            "peso": 1.2
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "dor abdominal",
+            "peso": 1.2
+          },
+          {
+            "s": "urina escura",
+            "peso": 1.3
+          },
+          {
+            "s": "fezes claras",
+            "peso": 1.2
+          },
+          {
+            "s": "anorexia",
+            "peso": 1.2
+          },
+          {
+            "s": "vômito",
+            "peso": 1.1
+          },
+          {
+            "s": "hepatomegalia",
+            "peso": 1.2
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "icterícia"
+          ]
+        }
+      },
+      {
+        "doenca": "Cirrose Hepática",
+        "tipo": "fisico",
+        "descricao": "Estágio terminal de fibrose hepática progressiva com perda da arquitetura do fígado, causada principalmente por álcool, hepatites B e C.",
+        "tratamento": "Tratamento da causa base, abstinência do álcool, diuréticos para ascite, betabloqueadores para hipertensão portal, transplante hepático.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "icterícia progressiva",
+            "peso": 1.5
+          },
+          {
+            "s": "ascite",
+            "peso": 1.5
+          },
+          {
+            "s": "circulação colateral abdominal",
+            "peso": 1.4
+          },
+          {
+            "s": "hematêmese",
+            "peso": 1.4
+          },
+          {
+            "s": "hepatomegalia",
+            "peso": 1.2
+          },
+          {
+            "s": "esplenomegalia",
+            "peso": 1.2
+          },
+          {
+            "s": "edema de membros inferiores",
+            "peso": 1.3
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.2
+          },
+          {
+            "s": "ginecomastia",
+            "peso": 1.1
+          },
+          {
+            "s": "aranhas vasculares",
+            "peso": 1.1
+          },
+          {
+            "s": "encefalopatia hepática",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "icterícia progressiva",
+            "ascite"
+          ]
+        }
+      },
+      {
+        "doenca": "Doença de Crohn",
+        "tipo": "fisico",
+        "descricao": "Doença inflamatória intestinal crônica que pode afetar qualquer segmento do trato gastrointestinal, com inflamação transmural.",
+        "tratamento": "Aminossalicilatos, corticoides, imunossupressores (azatioprina, metotrexato), biológicos (anti-TNF), cirurgia em complicações.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor abdominal",
+            "peso": 1.5
+          },
+          {
+            "s": "diarreia crônica",
+            "peso": 1.4
+          },
+          {
+            "s": "perda de peso",
+            "peso": 1.3
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "febre",
+            "peso": 1.2
+          },
+          {
+            "s": "fezes com sangue",
+            "peso": 1.2
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.1
+          },
+          {
+            "s": "úlceras orais",
+            "peso": 1.1
+          },
+          {
+            "s": "fístulas",
+            "peso": 1.2
+          },
+          {
+            "s": "linfadenopatia",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dor abdominal",
+            "diarreia crônica"
+          ]
+        }
+      },
+      {
+        "doenca": "Pancreatite Aguda",
+        "tipo": "fisico",
+        "descricao": "Inflamação aguda do pâncreas, frequentemente causada por cálculos biliares ou álcool. Pode variar de leve a potencialmente fatal.",
+        "tratamento": "Jejum, hidratação venosa intensa, analgesia, nutrição enteral precoce. Casos graves em UTI, colangiopancreatografia retrógrada.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor em barra abdominal",
+            "peso": 1.6
+          },
+          {
+            "s": "dor abdominal superior",
+            "peso": 1.5
+          },
+          {
+            "s": "irradiação para dorso",
+            "peso": 1.4
+          },
+          {
+            "s": "náusea",
+            "peso": 1.3
+          },
+          {
+            "s": "vômito",
+            "peso": 1.3
+          },
+          {
+            "s": "febre",
+            "peso": 1.2
+          },
+          {
+            "s": "distensão abdominal",
+            "peso": 1.2
+          },
+          {
+            "s": "icterícia",
+            "peso": 1.1
+          },
+          {
+            "s": "taquicardia",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dor em barra abdominal"
+          ]
+        }
+      },
+      {
+        "doenca": "Insuficiência Renal Crônica",
+        "tipo": "fisico",
+        "descricao": "Perda progressiva e irreversível da função renal. Estágio terminal requer diálise ou transplante renal.",
+        "tratamento": "Controle da causa base, dieta hipoproteica e hipossódica, anti-hipertensivos, eritropoetina, diálise, transplante renal.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "edema",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "náusea",
+            "peso": 1.3
+          },
+          {
+            "s": "anorexia",
+            "peso": 1.2
+          },
+          {
+            "s": "prurido",
+            "peso": 1.3
+          },
+          {
+            "s": "palidez",
+            "peso": 1.2
+          },
+          {
+            "s": "hematúria",
+            "peso": 1.2
+          },
+          {
+            "s": "proteinúria",
+            "peso": 1.3
+          },
+          {
+            "s": "oligúria",
+            "peso": 1.2
+          },
+          {
+            "s": "hipertensão arterial",
+            "peso": 1.3
+          },
+          {
+            "s": "confusão mental",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "edema",
+            "fadiga"
+          ]
+        }
+      },
+      {
+        "doenca": "Gota",
+        "tipo": "fisico",
+        "descricao": "Artrite inflamatória causada pelo depósito de cristais de urato monossódico nas articulações, decorrente de hiperuricemia.",
+        "tratamento": "Colchicina, anti-inflamatórios na crise aguda. Alopurinol para redução do ácido úrico. Dieta com restrição de purinas.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor articular intensa",
+            "peso": 1.6
+          },
+          {
+            "s": "inchaço articular",
+            "peso": 1.5
+          },
+          {
+            "s": "eritema e calor local",
+            "peso": 1.4
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.4
+          },
+          {
+            "s": "dor no hálux",
+            "peso": 1.3
+          },
+          {
+            "s": "tofos",
+            "peso": 1.3
+          },
+          {
+            "s": "febre",
+            "peso": 1.1
+          },
+          {
+            "s": "limitação de movimento",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dor articular intensa",
+            "eritema e calor local"
+          ]
+        }
+      },
+      {
+        "doenca": "Epilepsia",
+        "tipo": "fisico",
+        "descricao": "Transtorno neurológico crônico caracterizado por crises epilépticas recorrentes, causadas por atividade elétrica anormal no cérebro.",
+        "tratamento": "Anticonvulsivantes (valproato, lamotrigina, carbamazepina, levetiracetam). Cirurgia em casos refratários. Dieta cetogênica.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "convulsão",
+            "peso": 1.6
+          },
+          {
+            "s": "crise convulsiva",
+            "peso": 1.5
+          },
+          {
+            "s": "perda de consciência",
+            "peso": 1.4
+          },
+          {
+            "s": "espasmos",
+            "peso": 1.3
+          },
+          {
+            "s": "mioclonias",
+            "peso": 1.2
+          },
+          {
+            "s": "ausência",
+            "peso": 1.3
+          },
+          {
+            "s": "automatismos",
+            "peso": 1.2
+          },
+          {
+            "s": "confusão pós-ictal",
+            "peso": 1.2
+          },
+          {
+            "s": "mordedura de língua",
+            "peso": 1.1
+          },
+          {
+            "s": "incontinência urinária durante crise",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "convulsão"
+          ]
+        }
+      },
+      {
+        "doenca": "Meningite Bacteriana",
+        "tipo": "fisico",
+        "descricao": "Inflamação das meninges por bactérias (Neisseria meningitidis, Streptococcus pneumoniae). Emergência médica com elevada mortalidade.",
+        "tratamento": "Antibioticoterapia endovenosa imediata (ceftriaxona + dexametasona), isolamento, vacinação preventiva, UTI.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "cefaleia intensa",
+            "peso": 1.5
+          },
+          {
+            "s": "febre alta",
+            "peso": 1.5
+          },
+          {
+            "s": "rigidez de nuca",
+            "peso": 1.6
+          },
+          {
+            "s": "fotofobia",
+            "peso": 1.4
+          },
+          {
+            "s": "fonofobia",
+            "peso": 1.3
+          },
+          {
+            "s": "náusea",
+            "peso": 1.2
+          },
+          {
+            "s": "vômito",
+            "peso": 1.2
+          },
+          {
+            "s": "petéquias",
+            "peso": 1.3
+          },
+          {
+            "s": "alteração da consciência",
+            "peso": 1.4
+          },
+          {
+            "s": "convulsão",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "rigidez de nuca",
+            "febre alta"
+          ]
+        }
+      },
+      {
+        "doenca": "Sepse",
+        "tipo": "fisico",
+        "descricao": "Resposta inflamatória sistêmica disfuncional e potencialmente fatal a uma infecção. Emergência médica com alta mortalidade.",
+        "tratamento": "Antibioticoterapia precoce e de amplo espectro, ressuscitação volêmica, controle do foco infeccioso, suporte em UTI, vasopressores.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "febre alta",
+            "peso": 1.5
+          },
+          {
+            "s": "hipotermia",
+            "peso": 1.2
+          },
+          {
+            "s": "taquicardia",
+            "peso": 1.4
+          },
+          {
+            "s": "taquipneia",
+            "peso": 1.4
+          },
+          {
+            "s": "alteração da consciência",
+            "peso": 1.4
+          },
+          {
+            "s": "hipotensão arterial",
+            "peso": 1.5
+          },
+          {
+            "s": "confusão mental",
+            "peso": 1.3
+          },
+          {
+            "s": "oligúria",
+            "peso": 1.3
+          },
+          {
+            "s": "cianose",
+            "peso": 1.2
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "taquicardia",
+            "hipotensão arterial"
+          ]
+        }
+      },
+      {
+        "doenca": "Psoríase",
+        "tipo": "fisico",
+        "descricao": "Doença inflamatória crônica da pele, autoimune, caracterizada por placas eritematosas com escamas branco-prateadas, principalmente em cotovelos, joelhos e couro cabeludo.",
+        "tratamento": "Emolientes, corticoides tópicos, análogos da vitamina D, fototerapia (UVB), metotrexato, ciclosporina, biológicos (anti-TNF, anti-IL17).",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "pele com escamas prateadas",
+            "peso": 1.6
+          },
+          {
+            "s": "placas eritematosas",
+            "peso": 1.5
+          },
+          {
+            "s": "lesões simétricas",
+            "peso": 1.3
+          },
+          {
+            "s": "prurido",
+            "peso": 1.3
+          },
+          {
+            "s": "pele espessada",
+            "peso": 1.3
+          },
+          {
+            "s": "descamação",
+            "peso": 1.3
+          },
+          {
+            "s": "artralgia",
+            "peso": 1.1
+          },
+          {
+            "s": "onicólise",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "pele com escamas prateadas",
+            "placas eritematosas"
+          ]
+        }
+      },
+      {
+        "doenca": "Herpes Zóster",
+        "tipo": "fisico",
+        "descricao": "Reativação do vírus varicela-zóster latente nos gânglios nervosos, causando dor e erupção vesicular em dermátomo específico.",
+        "tratamento": "Antivirais (aciclovir, valaciclovir, famciclovir) precocemente, analgésicos, corticoides em casos selecionados, vacina preventiva.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "vesículas em faixa",
+            "peso": 1.6
+          },
+          {
+            "s": "dor em queimação na pele",
+            "peso": 1.5
+          },
+          {
+            "s": "neuralgia pós-herpética",
+            "peso": 1.4
+          },
+          {
+            "s": "prurido",
+            "peso": 1.2
+          },
+          {
+            "s": "febre baixa",
+            "peso": 1.1
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 1.0
+          },
+          {
+            "s": "hiperestesia",
+            "peso": 1.3
+          },
+          {
+            "s": "eritema localizado",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "vesículas em faixa",
+            "dor em queimação na pele"
+          ]
+        }
+      },
+      {
+        "doenca": "Celulite Infecciosa",
+        "tipo": "fisico",
+        "descricao": "Infecção bacteriana aguda da derme e tecido subcutâneo, geralmente causada por Streptococcus pyogenes ou Staphylococcus aureus.",
+        "tratamento": "Antibióticos (cefalexina, amoxicilina-clavulanato, clindamicina). Casos graves: antibióticos endovenosos. Elevação e repouso do membro.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "eritema e calor local",
+            "peso": 1.5
+          },
+          {
+            "s": "inchaço",
+            "peso": 1.4
+          },
+          {
+            "s": "limites imprecisos na pele",
+            "peso": 1.3
+          },
+          {
+            "s": "febre",
+            "peso": 1.3
+          },
+          {
+            "s": "dor local",
+            "peso": 1.4
+          },
+          {
+            "s": "linfangite",
+            "peso": 1.3
+          },
+          {
+            "s": "linfonodos aumentados",
+            "peso": 1.2
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "eritema e calor local",
+            "inchaço"
+          ]
+        }
+      },
+      {
+        "doenca": "Doença de Alzheimer",
+        "tipo": "fisico",
+        "descricao": "Doença neurodegenerativa progressiva e mais comum causa de demência, com depósito de placas de beta-amiloide e emaranhados neurofibrilares.",
+        "tratamento": "Inibidores da colinesterase (donepezila, rivastigmina, galantamina), memantina, estimulação cognitiva, suporte familiar.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "perda de memória",
+            "peso": 1.6
+          },
+          {
+            "s": "amnésia anterógrada",
+            "peso": 1.5
+          },
+          {
+            "s": "confusão mental",
+            "peso": 1.4
+          },
+          {
+            "s": "desorientação temporal",
+            "peso": 1.4
+          },
+          {
+            "s": "desorientação espacial",
+            "peso": 1.4
+          },
+          {
+            "s": "dificuldade de planejamento",
+            "peso": 1.3
+          },
+          {
+            "s": "afasia",
+            "peso": 1.2
+          },
+          {
+            "s": "agnosia",
+            "peso": 1.2
+          },
+          {
+            "s": "apraxia",
+            "peso": 1.2
+          },
+          {
+            "s": "alteração de comportamento",
+            "peso": 1.2
+          },
+          {
+            "s": "desinibição",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "perda de memória",
+            "amnésia anterógrada"
+          ]
+        }
+      },
+      {
+        "doenca": "Glaucoma",
+        "tipo": "fisico",
+        "descricao": "Doença ocular progressiva causada principalmente pelo aumento da pressão intraocular, levando a lesão do nervo óptico e perda de visão.",
+        "tratamento": "Colírios hipotensores oculares (beta-bloqueadores, análogos de prostaglandina, inibidores de anidrase carbônica), trabeculoplastia a laser, cirurgia.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "visão em túnel",
+            "peso": 1.5
+          },
+          {
+            "s": "pressão ocular aumentada",
+            "peso": 1.5
+          },
+          {
+            "s": "perda de campo visual",
+            "peso": 1.5
+          },
+          {
+            "s": "dor ocular súbita intensa",
+            "peso": 1.3
+          },
+          {
+            "s": "visão de halos",
+            "peso": 1.3
+          },
+          {
+            "s": "olho vermelho com dor",
+            "peso": 1.2
+          },
+          {
+            "s": "náusea",
+            "peso": 1.1
+          },
+          {
+            "s": "diminuição da visão",
+            "peso": 1.4
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 2,
+          "sintomas_obrigatorios": [
+            "visão em túnel"
+          ]
+        }
+      },
+      {
+        "doenca": "Diabetes Mellitus Tipo 1",
+        "tipo": "fisico",
+        "descricao": "Doença autoimune que destrói as células beta do pâncreas, resultando em deficiência absoluta de insulina. Mais comum em crianças e jovens.",
+        "tratamento": "Insulinoterapia obrigatória (múltiplas doses diárias ou bomba de insulina), monitoramento glicêmico, dieta, exercício físico.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "polidipsia",
+            "peso": 1.5
+          },
+          {
+            "s": "poliúria",
+            "peso": 1.5
+          },
+          {
+            "s": "perda de peso",
+            "peso": 1.5
+          },
+          {
+            "s": "polifagia",
+            "peso": 1.3
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "visão turva",
+            "peso": 1.2
+          },
+          {
+            "s": "cetonúria",
+            "peso": 1.3
+          },
+          {
+            "s": "hálito cetônico",
+            "peso": 1.2
+          },
+          {
+            "s": "náusea",
+            "peso": 1.0
+          },
+          {
+            "s": "vômito",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "polidipsia",
+            "poliúria",
+            "perda de peso"
+          ]
+        }
+      },
+      {
+        "doenca": "Colecistite Aguda",
+        "tipo": "fisico",
+        "descricao": "Inflamação aguda da vesícula biliar, geralmente causada por cálculos biliares que obstruem o ducto cístico.",
+        "tratamento": "Colecistectomia (cirurgia laparoscópica), antibióticos, analgésicos, dieta sem gordura.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor abdominal superior",
+            "peso": 1.5
+          },
+          {
+            "s": "dor no hipocôndrio direito",
+            "peso": 1.6
+          },
+          {
+            "s": "náusea",
+            "peso": 1.3
+          },
+          {
+            "s": "vômito",
+            "peso": 1.2
+          },
+          {
+            "s": "febre",
+            "peso": 1.3
+          },
+          {
+            "s": "icterícia",
+            "peso": 1.2
+          },
+          {
+            "s": "intolerância a gorduras",
+            "peso": 1.2
+          },
+          {
+            "s": "sinal de Murphy",
+            "peso": 1.4
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "dor no hipocôndrio direito"
+          ]
+        }
+      },
+      {
+        "doenca": "Faringite Aguda",
+        "tipo": "fisico",
+        "descricao": "Inflamação da faringe, geralmente de origem viral ou bacteriana, causando dor e dificuldade para engolir.",
+        "tratamento": "Hidratação, analgésicos, anti-inflamatórios. Casos bacterianos (estreptocócicos) requerem antibióticos.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "dor de garganta",
+            "peso": 1.5
+          },
+          {
+            "s": "dor ao engolir",
+            "peso": 1.4
+          },
+          {
+            "s": "febre",
+            "peso": 1.0
+          },
+          {
+            "s": "garganta vermelha",
+            "peso": 1.3
+          },
+          {
+            "s": "placas na garganta",
+            "peso": 1.2
+          },
+          {
+            "s": "amígdalas inchadas",
+            "peso": 1.2
+          },
+          {
+            "s": "rouquidão",
+            "peso": 0.8
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 0.7
+          },
+          {
+            "s": "ínguas dolorosas no pescoço",
+            "peso": 0.9
+          }
+        ]
+      },
+      {
+        "doenca": "Varicela (Catapora)",
+        "tipo": "fisico",
+        "descricao": "Doença infecciosa viral altamente contagiosa, comum na infância, causada pelo vírus varicela-zóster.",
+        "tratamento": "Repouso, hidratação, anti-histamínicos para o prurido, antitérmicos. Evitar aspirina. Casos graves podem precisar de antivirais.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "erupção cutânea",
+            "peso": 1.5
+          },
+          {
+            "s": "bolhas",
+            "peso": 1.5
+          },
+          {
+            "s": "prurido intenso",
+            "peso": 1.3
+          },
+          {
+            "s": "febre",
+            "peso": 1.0
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 0.8
+          },
+          {
+            "s": "vesículas",
+            "peso": 1.3
+          },
+          {
+            "s": "crostas na pele",
+            "peso": 1.0
+          },
+          {
+            "s": "perda de apetite",
+            "peso": 0.6
+          },
+          {
+            "s": "dor de cabeça",
+            "peso": 0.5
+          }
+        ]
+      },
+      {
+        "doenca": "Sarampo",
+        "tipo": "fisico",
+        "descricao": "Doença viral altamente contagiosa que causa exantema característico, febre alta e complicações respiratórias.",
+        "tratamento": "Suporte clínico, hidratação, antitérmicos, vitamina A. Não há tratamento antiviral específico amplamente usado.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "febre alta persistente",
+            "peso": 1.6
+          },
+          {
+            "s": "erupção cutânea",
+            "peso": 1.4
+          },
+          {
+            "s": "exantema morbiliforme",
+            "peso": 1.5
+          },
+          {
+            "s": "tosse",
+            "peso": 1.0
+          },
+          {
+            "s": "corrimento nasal",
+            "peso": 0.9
+          },
+          {
+            "s": "conjuntivite",
+            "peso": 1.2
+          },
+          {
+            "s": "fotofobia",
+            "peso": 0.8
+          },
+          {
+            "s": "manchas na pele",
+            "peso": 1.1
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Rubéola",
+        "tipo": "fisico",
+        "descricao": "Infecção viral geralmente leve, mas perigosa em gestantes pelo risco de malformações fetais.",
+        "tratamento": "Suporte clínico e antitérmicos. Prevenção por vacinação (vacina tríplice viral).",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "erupção cutânea",
+            "peso": 1.2
+          },
+          {
+            "s": "febre baixa",
+            "peso": 0.9
+          },
+          {
+            "s": "linfonodos aumentados",
+            "peso": 1.2
+          },
+          {
+            "s": "ínguas dolorosas no pescoço",
+            "peso": 1.1
+          },
+          {
+            "s": "dor articular",
+            "peso": 0.8
+          },
+          {
+            "s": "conjuntivite",
+            "peso": 0.7
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Caxumba (Parotidite)",
+        "tipo": "fisico",
+        "descricao": "Infecção viral que afeta as glândulas salivares, causando inchaço doloroso na região da face.",
+        "tratamento": "Repouso, analgésicos, compressas. Atenção a complicações como orquite e meningite.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "inchaço no pescoço visível",
+            "peso": 1.5
+          },
+          {
+            "s": "dor facial",
+            "peso": 1.3
+          },
+          {
+            "s": "febre",
+            "peso": 1.0
+          },
+          {
+            "s": "dor ao engolir",
+            "peso": 0.9
+          },
+          {
+            "s": "dor de ouvido",
+            "peso": 0.7
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 0.7
+          },
+          {
+            "s": "dor testicular",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Amigdalite Bacteriana",
+        "tipo": "fisico",
+        "descricao": "Infecção bacteriana das amígdalas, frequentemente causada por estreptococo, com risco de complicações se não tratada.",
+        "tratamento": "Antibioticoterapia (geralmente penicilina), analgésicos e repouso.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor de garganta",
+            "peso": 1.5
+          },
+          {
+            "s": "febre alta persistente",
+            "peso": 1.3
+          },
+          {
+            "s": "placas na garganta",
+            "peso": 1.4
+          },
+          {
+            "s": "amígdalas inchadas",
+            "peso": 1.4
+          },
+          {
+            "s": "dor ao engolir",
+            "peso": 1.2
+          },
+          {
+            "s": "mau hálito",
+            "peso": 0.8
+          },
+          {
+            "s": "ínguas dolorosas no pescoço",
+            "peso": 1.0
+          },
+          {
+            "s": "dor de cabeça",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Hérnia de Disco Lombar",
+        "tipo": "fisico",
+        "descricao": "Deslocamento do núcleo do disco intervertebral lombar, comprimindo raízes nervosas e causando dor irradiada.",
+        "tratamento": "Fisioterapia, analgésicos, anti-inflamatórios, repouso relativo. Cirurgia em casos refratários ou com déficit neurológico.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor lombar intensa",
+            "peso": 1.6
+          },
+          {
+            "s": "dor ciática",
+            "peso": 1.5
+          },
+          {
+            "s": "dor que irradia pela perna",
+            "peso": 1.4
+          },
+          {
+            "s": "formigamento que desce pela perna",
+            "peso": 1.3
+          },
+          {
+            "s": "dormência",
+            "peso": 1.0
+          },
+          {
+            "s": "dor que piora ao tossir ou espirrar",
+            "peso": 1.1
+          },
+          {
+            "s": "fraqueza muscular",
+            "peso": 0.9
+          },
+          {
+            "s": "limitação de movimento",
+            "peso": 0.8
+          },
+          {
+            "s": "dor que piora ao sentar",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Cálculo Biliar (Colelitíase)",
+        "tipo": "fisico",
+        "descricao": "Formação de cálculos na vesícula biliar, podendo causar dor abdominal intensa, especialmente após refeições gordurosas.",
+        "tratamento": "Dieta com restrição de gorduras, analgésicos. Colecistectomia (remoção da vesícula) em casos recorrentes ou complicados.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor no hipocôndrio direito",
+            "peso": 1.6
+          },
+          {
+            "s": "dor abdominal que piora após comer",
+            "peso": 1.4
+          },
+          {
+            "s": "intolerância a gorduras",
+            "peso": 1.3
+          },
+          {
+            "s": "náusea",
+            "peso": 1.0
+          },
+          {
+            "s": "vômito",
+            "peso": 0.9
+          },
+          {
+            "s": "icterícia",
+            "peso": 0.8
+          },
+          {
+            "s": "dor que irradia para o dorso",
+            "peso": 1.0
+          },
+          {
+            "s": "sinal de murphy",
+            "peso": 1.2
+          }
+        ]
+      },
+      {
+        "doenca": "Trombose Venosa Profunda",
+        "tipo": "fisico",
+        "descricao": "Formação de coágulo sanguíneo em veia profunda, geralmente nas pernas, com risco de embolia pulmonar.",
+        "tratamento": "Anticoagulação imediata, elevação do membro, meias de compressão. Emergência médica em suspeita de embolia.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "inchaço assimétrico na perna",
+            "peso": 1.6
+          },
+          {
+            "s": "dor unilateral",
+            "peso": 1.4
+          },
+          {
+            "s": "vermelhidão com calor local",
+            "peso": 1.3
+          },
+          {
+            "s": "inchaço progressivo nas pernas",
+            "peso": 1.2
+          },
+          {
+            "s": "veias varicosas",
+            "peso": 0.6
+          },
+          {
+            "s": "dor na perna ao caminhar",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Embolia Pulmonar",
+        "tipo": "fisico",
+        "descricao": "Obstrução de uma artéria pulmonar por um coágulo, geralmente proveniente de trombose venosa, com risco de morte.",
+        "tratamento": "Emergência médica: anticoagulação ou trombólise, suporte de oxigênio, monitorização hospitalar intensiva.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "falta de ar súbita",
+            "peso": 1.7
+          },
+          {
+            "s": "dor torácica que piora com a respiração",
+            "peso": 1.5
+          },
+          {
+            "s": "taquicardia",
+            "peso": 1.2
+          },
+          {
+            "s": "tosse com sangue",
+            "peso": 1.0
+          },
+          {
+            "s": "ansiedade",
+            "peso": 0.6
+          },
+          {
+            "s": "hipoxemia",
+            "peso": 1.3
+          },
+          {
+            "s": "desmaio",
+            "peso": 0.9
+          },
+          {
+            "s": "cianose",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Acidente Vascular Cerebral Hemorrágico",
+        "tipo": "fisico",
+        "descricao": "Sangramento dentro do cérebro ou ao seu redor, causando dano neurológico súbito e potencialmente fatal.",
+        "tratamento": "Emergência médica imediata: controle de pressão, possível neurocirurgia, monitorização em UTI.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor de cabeça intensa",
+            "peso": 1.7
+          },
+          {
+            "s": "fraqueza repentina de um lado do corpo",
+            "peso": 1.6
+          },
+          {
+            "s": "dificuldade súbita para falar",
+            "peso": 1.5
+          },
+          {
+            "s": "confusão súbita",
+            "peso": 1.3
+          },
+          {
+            "s": "vômito",
+            "peso": 0.9
+          },
+          {
+            "s": "perda de consciência",
+            "peso": 1.2
+          },
+          {
+            "s": "rigidez de nuca",
+            "peso": 0.8
+          },
+          {
+            "s": "alteração da consciência",
+            "peso": 1.1
+          }
+        ]
+      },
+      {
+        "doenca": "Crise Hipertensiva",
+        "tipo": "fisico",
+        "descricao": "Elevação súbita e grave da pressão arterial, com risco de dano a órgãos-alvo (cérebro, coração, rins).",
+        "tratamento": "Emergência médica: redução controlada da pressão arterial sob monitorização, identificação da causa.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "hipertensão arterial",
+            "peso": 1.6
+          },
+          {
+            "s": "dor de cabeça intensa",
+            "peso": 1.3
+          },
+          {
+            "s": "visão turva",
+            "peso": 1.0
+          },
+          {
+            "s": "dor no peito",
+            "peso": 0.9
+          },
+          {
+            "s": "falta de ar",
+            "peso": 0.8
+          },
+          {
+            "s": "zumbido",
+            "peso": 0.6
+          },
+          {
+            "s": "náusea",
+            "peso": 0.6
+          },
+          {
+            "s": "confusão mental",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Cetoacidose Diabética",
+        "tipo": "fisico",
+        "descricao": "Complicação grave do diabetes caracterizada por acúmulo de cetonas no sangue, exigindo tratamento de urgência.",
+        "tratamento": "Emergência médica: reposição de insulina e fluidos intravenosos, correção de eletrólitos em ambiente hospitalar.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "sede intensa e constante",
+            "peso": 1.5
+          },
+          {
+            "s": "poliúria",
+            "peso": 1.3
+          },
+          {
+            "s": "hálito cetônico",
+            "peso": 1.5
+          },
+          {
+            "s": "náusea",
+            "peso": 1.0
+          },
+          {
+            "s": "vômito",
+            "peso": 1.0
+          },
+          {
+            "s": "dor abdominal",
+            "peso": 0.9
+          },
+          {
+            "s": "respiração rápida e superficial",
+            "peso": 1.2
+          },
+          {
+            "s": "confusão mental",
+            "peso": 1.0
+          },
+          {
+            "s": "cetonúria",
+            "peso": 1.4
+          }
+        ]
+      },
+      {
+        "doenca": "Hipoglicemia",
+        "tipo": "fisico",
+        "descricao": "Queda anormal da glicose no sangue, comum em diabéticos em tratamento, podendo levar à perda de consciência.",
+        "tratamento": "Ingestão imediata de carboidratos simples; em casos graves, glucagon ou glicose intravenosa.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "sudorese fria",
+            "peso": 1.4
+          },
+          {
+            "s": "tremor",
+            "peso": 1.3
+          },
+          {
+            "s": "fome excessiva",
+            "peso": 1.0
+          },
+          {
+            "s": "tontura",
+            "peso": 1.1
+          },
+          {
+            "s": "confusão mental",
+            "peso": 1.0
+          },
+          {
+            "s": "palpitação",
+            "peso": 0.9
+          },
+          {
+            "s": "visão turva",
+            "peso": 0.7
+          },
+          {
+            "s": "desmaio",
+            "peso": 0.8
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Angina Pectoris Estável",
+        "tipo": "fisico",
+        "descricao": "Dor torácica causada por isquemia cardíaca transitória, geralmente desencadeada por esforço e aliviada com repouso.",
+        "tratamento": "Nitratos, betabloqueadores, controle de fatores de risco cardiovascular, eventual revascularização.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor no peito em aperto",
+            "peso": 1.5
+          },
+          {
+            "s": "dor no peito que irradia para o braço",
+            "peso": 1.3
+          },
+          {
+            "s": "falta de ar aos mínimos esforços",
+            "peso": 1.0
+          },
+          {
+            "s": "opressão torácica",
+            "peso": 1.3
+          },
+          {
+            "s": "sudorese",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Fibrilação Atrial",
+        "tipo": "fisico",
+        "descricao": "Arritmia cardíaca caracterizada por batimentos irregulares e rápidos nos átrios, aumentando risco de AVC.",
+        "tratamento": "Controle de frequência/ritmo cardíaco, anticoagulação para prevenção de AVC, eventual cardioversão.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "palpitação",
+            "peso": 1.5
+          },
+          {
+            "s": "batimentos irregulares",
+            "peso": 1.5
+          },
+          {
+            "s": "falta de ar",
+            "peso": 1.0
+          },
+          {
+            "s": "fadiga",
+            "peso": 0.8
+          },
+          {
+            "s": "tontura",
+            "peso": 0.8
+          },
+          {
+            "s": "sensação de coração disparado",
+            "peso": 1.2
+          },
+          {
+            "s": "desmaio",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Faringotonsilite Viral",
+        "tipo": "fisico",
+        "descricao": "Inflamação viral da garganta e amígdalas, geralmente autolimitada e associada a quadros gripais.",
+        "tratamento": "Hidratação, analgésicos, repouso. Não requer antibióticos.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "dor de garganta",
+            "peso": 1.3
+          },
+          {
+            "s": "tosse",
+            "peso": 0.9
+          },
+          {
+            "s": "febre baixa",
+            "peso": 0.8
+          },
+          {
+            "s": "corrimento nasal",
+            "peso": 0.8
+          },
+          {
+            "s": "garganta seca",
+            "peso": 0.7
+          },
+          {
+            "s": "rouquidão",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Otite Externa",
+        "tipo": "fisico",
+        "descricao": "Inflamação do canal auditivo externo, comum após exposição à água ('ouvido de nadador').",
+        "tratamento": "Gotas otológicas com antibiótico/anti-inflamatório, manter o ouvido seco.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "dor de ouvido",
+            "peso": 1.5
+          },
+          {
+            "s": "otorreia",
+            "peso": 1.0
+          },
+          {
+            "s": "prurido no nariz",
+            "peso": 0.3
+          },
+          {
+            "s": "sensação de ouvido tampado",
+            "peso": 0.9
+          },
+          {
+            "s": "diminuição da audição",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Conjuntivite Bacteriana",
+        "tipo": "fisico",
+        "descricao": "Infecção bacteriana da conjuntiva ocular, com secreção purulenta característica.",
+        "tratamento": "Colírios antibióticos, higiene ocular rigorosa, evitar compartilhar objetos de uso pessoal.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "olhos vermelhos",
+            "peso": 1.4
+          },
+          {
+            "s": "secreção ocular",
+            "peso": 1.4
+          },
+          {
+            "s": "olhos inchados",
+            "peso": 1.0
+          },
+          {
+            "s": "sensação de areia",
+            "peso": 1.1
+          },
+          {
+            "s": "lacrimejamento",
+            "peso": 0.8
+          },
+          {
+            "s": "prurido ocular",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Glaucoma Agudo de Ângulo Fechado",
+        "tipo": "fisico",
+        "descricao": "Aumento súbito e grave da pressão intraocular, emergência oftalmológica com risco de perda visual permanente.",
+        "tratamento": "Emergência oftalmológica: redução imediata da pressão intraocular com medicação, possível cirurgia (iridotomia).",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "dor ocular súbita intensa",
+            "peso": 1.7
+          },
+          {
+            "s": "visão de halos",
+            "peso": 1.4
+          },
+          {
+            "s": "olho vermelho com dor",
+            "peso": 1.5
+          },
+          {
+            "s": "náusea",
+            "peso": 0.8
+          },
+          {
+            "s": "vômito",
+            "peso": 0.7
+          },
+          {
+            "s": "visão turva",
+            "peso": 1.0
+          },
+          {
+            "s": "pressão ocular aumentada",
+            "peso": 1.5
+          }
+        ]
+      },
+      {
+        "doenca": "Úlcera Peptídica",
+        "tipo": "fisico",
+        "descricao": "Lesão na mucosa do estômago ou duodeno, frequentemente associada à bactéria H. pylori ou uso de anti-inflamatórios.",
+        "tratamento": "Inibidores de bomba de prótons, erradicação do H. pylori quando presente, suspensão de anti-inflamatórios.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor abdominal em queimação",
+            "peso": 1.5
+          },
+          {
+            "s": "dor que melhora com alimentação",
+            "peso": 1.2
+          },
+          {
+            "s": "dor abdominal que piora à noite",
+            "peso": 1.1
+          },
+          {
+            "s": "azia frequente após refeições",
+            "peso": 1.0
+          },
+          {
+            "s": "náusea",
+            "peso": 0.8
+          },
+          {
+            "s": "vômito com sangue",
+            "peso": 1.3
+          },
+          {
+            "s": "fezes escuras",
+            "peso": 1.2
+          },
+          {
+            "s": "perda de peso",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Diverticulite",
+        "tipo": "fisico",
+        "descricao": "Inflamação ou infecção de pequenas bolsas (divertículos) na parede do intestino grosso.",
+        "tratamento": "Antibióticos, dieta líquida nos episódios agudos, cirurgia em casos recorrentes ou complicados.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor abdominal inferior",
+            "peso": 1.5
+          },
+          {
+            "s": "febre",
+            "peso": 1.0
+          },
+          {
+            "s": "constipação",
+            "peso": 0.9
+          },
+          {
+            "s": "diarreia",
+            "peso": 0.7
+          },
+          {
+            "s": "náusea",
+            "peso": 0.7
+          },
+          {
+            "s": "defesa abdominal",
+            "peso": 1.1
+          },
+          {
+            "s": "distensão abdominal",
+            "peso": 0.8
+          },
+          {
+            "s": "sangramento retal",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Doença Celíaca",
+        "tipo": "fisico",
+        "descricao": "Doença autoimune desencadeada pela ingestão de glúten, causando dano à mucosa intestinal e má absorção.",
+        "tratamento": "Dieta estritamente isenta de glúten por toda a vida, acompanhamento nutricional.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "diarreia crônica",
+            "peso": 1.5
+          },
+          {
+            "s": "distensão abdominal após refeições",
+            "peso": 1.3
+          },
+          {
+            "s": "perda de peso",
+            "peso": 1.0
+          },
+          {
+            "s": "fadiga",
+            "peso": 0.9
+          },
+          {
+            "s": "anemia por infecção",
+            "peso": 0.6
+          },
+          {
+            "s": "fezes gordurosas",
+            "peso": 1.2
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 0.5
+          },
+          {
+            "s": "dor abdominal recorrente",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Hipertrofia Prostática Benigna",
+        "tipo": "fisico",
+        "descricao": "Aumento benigno da próstata, comum em homens mais velhos, causando obstrução urinária progressiva.",
+        "tratamento": "Medicações para relaxar a musculatura prostática ou reduzir seu tamanho; cirurgia em casos avançados.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "dificuldade para iniciar a micção",
+            "peso": 1.4
+          },
+          {
+            "s": "jato urinário interrompido",
+            "peso": 1.2
+          },
+          {
+            "s": "gotejamento pós-miccional",
+            "peso": 1.1
+          },
+          {
+            "s": "noctúria frequente",
+            "peso": 1.2
+          },
+          {
+            "s": "sensação de bexiga não esvaziada",
+            "peso": 1.3
+          },
+          {
+            "s": "próstata aumentada",
+            "peso": 1.0
+          },
+          {
+            "s": "polaciúria",
+            "peso": 0.9
+          }
+        ]
+      },
+      {
+        "doenca": "Síndrome Nefrótica",
+        "tipo": "fisico",
+        "descricao": "Distúrbio renal caracterizado por perda excessiva de proteína na urina, causando edema generalizado.",
+        "tratamento": "Corticoides ou imunossupressores conforme a causa, dieta com restrição de sódio, diuréticos.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "edema facial",
+            "peso": 1.4
+          },
+          {
+            "s": "inchaço nas pernas",
+            "peso": 1.3
+          },
+          {
+            "s": "urina com espuma",
+            "peso": 1.4
+          },
+          {
+            "s": "proteinúria",
+            "peso": 1.5
+          },
+          {
+            "s": "ganho de peso",
+            "peso": 0.8
+          },
+          {
+            "s": "ascite",
+            "peso": 0.7
+          },
+          {
+            "s": "fadiga",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Cólica Renal",
+        "tipo": "fisico",
+        "descricao": "Dor intensa causada pela passagem de um cálculo pelo trato urinário, considerada uma das dores mais intensas conhecidas.",
+        "tratamento": "Analgesia potente, hidratação, medicamentos para facilitar a passagem do cálculo, eventual procedimento urológico.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dor em cólica",
+            "peso": 1.7
+          },
+          {
+            "s": "dor lombar que irradia para a virilha",
+            "peso": 1.5
+          },
+          {
+            "s": "sangue na urina",
+            "peso": 1.1
+          },
+          {
+            "s": "náusea",
+            "peso": 0.9
+          },
+          {
+            "s": "vômito",
+            "peso": 0.8
+          },
+          {
+            "s": "agitação",
+            "peso": 0.5
+          }
+        ]
+      },
+      {
+        "doenca": "Doença de Lyme",
+        "tipo": "fisico",
+        "descricao": "Infecção bacteriana transmitida por carrapatos, podendo afetar pele, articulações, coração e sistema nervoso.",
+        "tratamento": "Antibioticoterapia precoce, geralmente doxiciclina, conforme estágio da doença.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "eritema migratório",
+            "peso": 1.6
+          },
+          {
+            "s": "febre",
+            "peso": 1.0
+          },
+          {
+            "s": "dor articular",
+            "peso": 1.0
+          },
+          {
+            "s": "fadiga",
+            "peso": 0.9
+          },
+          {
+            "s": "dor de cabeça",
+            "peso": 0.7
+          },
+          {
+            "s": "rigidez de nuca",
+            "peso": 0.6
+          },
+          {
+            "s": "paralisia facial",
+            "peso": 0.8
+          }
+        ]
+      },
+      {
+        "doenca": "Mononucleose Infecciosa",
+        "tipo": "fisico",
+        "descricao": "Infecção viral (vírus Epstein-Barr) comum em adolescentes, causando fadiga intensa e linfonodos aumentados.",
+        "tratamento": "Repouso, hidratação, analgésicos. Evitar esportes de contato pelo risco de ruptura esplênica.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "fadiga crônica inexplicada",
+            "peso": 1.5
+          },
+          {
+            "s": "dor de garganta",
+            "peso": 1.2
+          },
+          {
+            "s": "febre",
+            "peso": 1.0
+          },
+          {
+            "s": "ínguas dolorosas no pescoço",
+            "peso": 1.3
+          },
+          {
+            "s": "esplenomegalia",
+            "peso": 1.0
+          },
+          {
+            "s": "amígdalas inchadas",
+            "peso": 0.9
+          },
+          {
+            "s": "mal-estar geral",
+            "peso": 0.8
+          }
+        ]
+      },
+      {
+        "doenca": "Pé Diabético",
+        "tipo": "fisico",
+        "descricao": "Complicação do diabetes que causa lesões nos pés devido à neuropatia e má circulação, com risco de infecção grave.",
+        "tratamento": "Controle glicêmico estrito, cuidados com a pele dos pés, tratamento de feridas, eventual desbridamento.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "ferida que não cicatriza há semanas",
+            "peso": 1.6
+          },
+          {
+            "s": "dormência",
+            "peso": 1.1
+          },
+          {
+            "s": "formigamento",
+            "peso": 1.0
+          },
+          {
+            "s": "necrose",
+            "peso": 0.9
+          },
+          {
+            "s": "infecções de repetição",
+            "peso": 0.8
+          },
+          {
+            "s": "perda de sensibilidade nas extremidades",
+            "peso": 1.2
+          }
+        ]
+      }
+    ],
+    "mentais": [
+      {
+        "doenca": "Transtorno de Ansiedade Generalizada",
+        "tipo": "psicologico",
+        "descricao": "Preocupação excessiva e persistente que interfere nas atividades diárias, acompanhada de sintomas físicos de ansiedade.",
+        "tratamento": "Terapia cognitivo-comportamental, ISRS (sertralina, escitalopram), SNRIs (venlafaxina), buspirona, técnicas de relaxamento.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "ansiedade",
+            "peso": 1.5
+          },
+          {
+            "s": "preocupação excessiva",
+            "peso": 1.5
+          },
+          {
+            "s": "inquietação",
+            "peso": 1.3
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.2
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.2
+          },
+          {
+            "s": "tensão muscular",
+            "peso": 1.2
+          },
+          {
+            "s": "insônia",
+            "peso": 1.3
+          },
+          {
+            "s": "falta de concentração",
+            "peso": 1.2
+          },
+          {
+            "s": "sudorese",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "ansiedade",
+            "preocupação excessiva"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno Depressivo Maior",
+        "tipo": "psicologico",
+        "descricao": "Transtorno de humor caracterizado por tristeza profunda, perda de interesse e sintomas que afetam significativamente a vida diária.",
+        "tratamento": "Antidepressivos (ISRS, SNRIs, bupropiona), psicoterapia, terapia cognitivo-comportamental, exercícios físicos, eletroconvulsoterapia em casos refratários.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "depressão",
+            "peso": 1.6
+          },
+          {
+            "s": "tristeza",
+            "peso": 1.5
+          },
+          {
+            "s": "anedonia",
+            "peso": 1.5
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "alteração do apetite",
+            "peso": 1.2
+          },
+          {
+            "s": "insônia",
+            "peso": 1.3
+          },
+          {
+            "s": "hipersonia",
+            "peso": 1.2
+          },
+          {
+            "s": "baixa autoestima",
+            "peso": 1.3
+          },
+          {
+            "s": "culpa excessiva",
+            "peso": 1.2
+          },
+          {
+            "s": "falta de concentração",
+            "peso": 1.2
+          },
+          {
+            "s": "ideação suicida",
+            "peso": 1.6
+          },
+          {
+            "s": "desesperança",
+            "peso": 1.4
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 5,
+          "sintomas_obrigatorios": [
+            "depressão",
+            "anedonia"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno do Pânico",
+        "tipo": "psicologico",
+        "descricao": "Ataques recorrentes e inesperados de pânico, com medo intenso e sintomas físicos graves, frequentemente associado a agorafobia.",
+        "tratamento": "ISRS (sertralina, paroxetina), terapia cognitivo-comportamental, exposição gradual, benzodiazepínicos para crises agudas.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "pânico",
+            "peso": 1.6
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.5
+          },
+          {
+            "s": "palpitação",
+            "peso": 1.4
+          },
+          {
+            "s": "sudorese",
+            "peso": 1.3
+          },
+          {
+            "s": "tremor",
+            "peso": 1.3
+          },
+          {
+            "s": "falta de ar",
+            "peso": 1.4
+          },
+          {
+            "s": "medo",
+            "peso": 1.5
+          },
+          {
+            "s": "tontura",
+            "peso": 1.2
+          },
+          {
+            "s": "despersonalização",
+            "peso": 1.2
+          },
+          {
+            "s": "medo de morrer",
+            "peso": 1.4
+          },
+          {
+            "s": "medo de enlouquecer",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "pânico"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno Obsessivo-Compulsivo",
+        "tipo": "psicologico",
+        "descricao": "Presença de obsessões (pensamentos intrusivos) e compulsões (comportamentos repetitivos) que causam sofrimento significativo e consomem tempo.",
+        "tratamento": "Terapia cognitivo-comportamental com exposição e prevenção de resposta, ISRS em doses altas (fluoxetina, fluvoxamina), clomipramina.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "obsessão",
+            "peso": 1.5
+          },
+          {
+            "s": "compulsão",
+            "peso": 1.5
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.4
+          },
+          {
+            "s": "rituais",
+            "peso": 1.4
+          },
+          {
+            "s": "pensamentos intrusivos",
+            "peso": 1.5
+          },
+          {
+            "s": "medo de contaminação",
+            "peso": 1.3
+          },
+          {
+            "s": "verificação repetitiva",
+            "peso": 1.3
+          },
+          {
+            "s": "lavagem excessiva",
+            "peso": 1.3
+          },
+          {
+            "s": "contagem compulsiva",
+            "peso": 1.2
+          },
+          {
+            "s": "ordenação compulsiva",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "obsessão",
+            "compulsão"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno Bipolar Tipo I",
+        "tipo": "psicologico",
+        "descricao": "Alternância entre episódios de mania (euforia, grandiosidade, energia aumentada) e depressão, com prejuízo funcional significativo.",
+        "tratamento": "Estabilizadores de humor (lítio, valproato, lamotrigina), antipsicóticos atípicos, psicoterapia, psicoeducação.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "mania",
+            "peso": 1.6
+          },
+          {
+            "s": "euforia",
+            "peso": 1.5
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.3
+          },
+          {
+            "s": "diminuição da necessidade de sono",
+            "peso": 1.4
+          },
+          {
+            "s": "aceleração do pensamento",
+            "peso": 1.4
+          },
+          {
+            "s": "grandiosidade",
+            "peso": 1.4
+          },
+          {
+            "s": "verborragia",
+            "peso": 1.3
+          },
+          {
+            "s": "distraibilidade",
+            "peso": 1.2
+          },
+          {
+            "s": "comportamento de risco",
+            "peso": 1.3
+          },
+          {
+            "s": "depressão",
+            "peso": 1.5
+          },
+          {
+            "s": "anedonia",
+            "peso": 1.4
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "mania",
+            "depressão"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno de Estresse Pós-Traumático",
+        "tipo": "psicologico",
+        "descricao": "Desenvolvimento de sintomas característicos após exposição a evento traumático, com revivência, evitação e hipervigilância.",
+        "tratamento": "Terapia cognitivo-comportamental focada no trauma, EMDR, ISRS (sertralina, paroxetina), prazosina para pesadelos.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "flashbacks",
+            "peso": 1.5
+          },
+          {
+            "s": "pesadelos",
+            "peso": 1.4
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.4
+          },
+          {
+            "s": "hipervigilância",
+            "peso": 1.3
+          },
+          {
+            "s": "evitação",
+            "peso": 1.3
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.2
+          },
+          {
+            "s": "insônia",
+            "peso": 1.3
+          },
+          {
+            "s": "depressão",
+            "peso": 1.3
+          },
+          {
+            "s": "resposta de sobressalto",
+            "peso": 1.2
+          },
+          {
+            "s": "despersonalização",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "flashbacks"
+          ]
+        }
+      },
+      {
+        "doenca": "Síndrome de Burnout",
+        "tipo": "psicologico",
+        "descricao": "Esgotamento físico e emocional relacionado ao trabalho, com despersonalização e redução da realização profissional.",
+        "tratamento": "Psicoterapia, redução de estresse, mudanças no estilo de vida e ambiente de trabalho, afastamento temporário se necessário.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "fadiga",
+            "peso": 1.5
+          },
+          {
+            "s": "exaustão emocional",
+            "peso": 1.5
+          },
+          {
+            "s": "depressão",
+            "peso": 1.3
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.3
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.2
+          },
+          {
+            "s": "insônia",
+            "peso": 1.2
+          },
+          {
+            "s": "apatia",
+            "peso": 1.3
+          },
+          {
+            "s": "falta de concentração",
+            "peso": 1.2
+          },
+          {
+            "s": "cinismo",
+            "peso": 1.2
+          },
+          {
+            "s": "baixa realização profissional",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "exaustão emocional"
+          ]
+        }
+      },
+      {
+        "doenca": "Fobia Social (Transtorno de Ansiedade Social)",
+        "tipo": "psicologico",
+        "descricao": "Medo intenso e persistente de situações sociais ou de desempenho, com medo de ser avaliado negativamente pelos outros.",
+        "tratamento": "Terapia cognitivo-comportamental, exposição gradual, ISRS (paroxetina, sertralina), betabloqueadores para ansiedade de desempenho.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "fobia social",
+            "peso": 1.5
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.4
+          },
+          {
+            "s": "medo",
+            "peso": 1.4
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.3
+          },
+          {
+            "s": "timidez excessiva",
+            "peso": 1.3
+          },
+          {
+            "s": "palpitação",
+            "peso": 1.2
+          },
+          {
+            "s": "sudorese",
+            "peso": 1.2
+          },
+          {
+            "s": "evitação",
+            "peso": 1.3
+          },
+          {
+            "s": "tremor",
+            "peso": 1.1
+          },
+          {
+            "s": "rubor facial",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "fobia social",
+            "ansiedade"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno de Personalidade Borderline",
+        "tipo": "psicologico",
+        "descricao": "Padrão de instabilidade nos relacionamentos interpessoais, autoimagem e afetos, com impulsividade acentuada.",
+        "tratamento": "Terapia dialética-comportamental (DBT), psicoterapia, estabilizadores de humor, ISRS para sintomas depressivos.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "labilidade emocional",
+            "peso": 1.5
+          },
+          {
+            "s": "instabilidade",
+            "peso": 1.5
+          },
+          {
+            "s": "impulsividade",
+            "peso": 1.4
+          },
+          {
+            "s": "automutilação",
+            "peso": 1.4
+          },
+          {
+            "s": "ideação suicida",
+            "peso": 1.5
+          },
+          {
+            "s": "medo de abandono",
+            "peso": 1.3
+          },
+          {
+            "s": "raiva intensa",
+            "peso": 1.3
+          },
+          {
+            "s": "despersonalização",
+            "peso": 1.2
+          },
+          {
+            "s": "vazio existencial",
+            "peso": 1.3
+          },
+          {
+            "s": "relacionamentos instáveis",
+            "peso": 1.3
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 5,
+          "sintomas_obrigatorios": [
+            "labilidade emocional",
+            "instabilidade"
+          ]
+        }
+      },
+      {
+        "doenca": "Anorexia Nervosa",
+        "tipo": "psicologico",
+        "descricao": "Transtorno alimentar caracterizado por restrição alimentar extrema, medo intenso de ganhar peso e distorção da imagem corporal.",
+        "tratamento": "Psicoterapia (terapia familiar para adolescentes), terapia nutricional, acompanhamento médico, hospitalização em casos graves, ISRS para comorbidades.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "restrição alimentar",
+            "peso": 1.6
+          },
+          {
+            "s": "perda de peso",
+            "peso": 1.6
+          },
+          {
+            "s": "medo de engordar",
+            "peso": 1.5
+          },
+          {
+            "s": "distorção da imagem corporal",
+            "peso": 1.5
+          },
+          {
+            "s": "amenorreia",
+            "peso": 1.3
+          },
+          {
+            "s": "fadiga",
+            "peso": 1.3
+          },
+          {
+            "s": "depressão",
+            "peso": 1.3
+          },
+          {
+            "s": "perfeccionismo",
+            "peso": 1.2
+          },
+          {
+            "s": "exercício excessivo",
+            "peso": 1.3
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "restrição alimentar",
+            "medo de engordar"
+          ]
+        }
+      },
+      {
+        "doenca": "Bulimia Nervosa",
+        "tipo": "psicologico",
+        "descricao": "Transtorno alimentar com episódios de compulsão alimentar seguidos de comportamentos compensatórios inadequados (vômitos, laxantes, exercícios excessivos).",
+        "tratamento": "Terapia cognitivo-comportamental, ISRS (fluoxetina), terapia nutricional, acompanhamento médico.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "compulsão alimentar",
+            "peso": 1.6
+          },
+          {
+            "s": "vômito autoinduzido",
+            "peso": 1.5
+          },
+          {
+            "s": "uso de laxantes",
+            "peso": 1.4
+          },
+          {
+            "s": "medo de engordar",
+            "peso": 1.4
+          },
+          {
+            "s": "distorção da imagem corporal",
+            "peso": 1.3
+          },
+          {
+            "s": "depressão",
+            "peso": 1.3
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          },
+          {
+            "s": "exercício excessivo",
+            "peso": 1.3
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "compulsão alimentar",
+            "vômito autoinduzido"
+          ]
+        }
+      },
+      {
+        "doenca": "Esquizofrenia",
+        "tipo": "psicologico",
+        "descricao": "Transtorno mental grave caracterizado por sintomas psicóticos (delírios, alucinações), desorganização do pensamento e comprometimento funcional.",
+        "tratamento": "Antipsicóticos (risperidona, olanzapina, clozapina), psicoterapia, reabilitação psicossocial, suporte familiar.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "alucinação",
+            "peso": 1.6
+          },
+          {
+            "s": "alucinação auditiva",
+            "peso": 1.5
+          },
+          {
+            "s": "delírio",
+            "peso": 1.5
+          },
+          {
+            "s": "delírio persecutório",
+            "peso": 1.4
+          },
+          {
+            "s": "pensamento desorganizado",
+            "peso": 1.4
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.3
+          },
+          {
+            "s": "embotamento afetivo",
+            "peso": 1.3
+          },
+          {
+            "s": "anedonia",
+            "peso": 1.2
+          },
+          {
+            "s": "avolição",
+            "peso": 1.2
+          },
+          {
+            "s": "catatonia",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "alucinação",
+            "delírio"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno de Déficit de Atenção e Hiperatividade (TDAH)",
+        "tipo": "psicologico",
+        "descricao": "Transtorno do neurodesenvolvimento caracterizado por desatenção, hiperatividade e impulsividade, com início na infância.",
+        "tratamento": "Psicoestimulantes (metilfenidato, lisdexanfetamina), terapia cognitivo-comportamental, estratégias organizacionais.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "falta de concentração",
+            "peso": 1.5
+          },
+          {
+            "s": "distração",
+            "peso": 1.4
+          },
+          {
+            "s": "hiperatividade",
+            "peso": 1.3
+          },
+          {
+            "s": "impulsividade",
+            "peso": 1.3
+          },
+          {
+            "s": "inquietação",
+            "peso": 1.3
+          },
+          {
+            "s": "esquecimento",
+            "peso": 1.2
+          },
+          {
+            "s": "desorganização",
+            "peso": 1.2
+          },
+          {
+            "s": "procrastinação",
+            "peso": 1.1
+          },
+          {
+            "s": "dificuldade em terminar tarefas",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "falta de concentração"
+          ]
+        }
+      },
+      {
+        "doenca": "Insônia Crônica",
+        "tipo": "psicologico",
+        "descricao": "Dificuldade persistente em iniciar ou manter o sono, ou despertar precoce, com prejuízo diurno significativo.",
+        "tratamento": "Terapia cognitivo-comportamental para insônia (TCC-I), higiene do sono, melatonina, agonistas de receptores de melatonina.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "insônia inicial",
+            "peso": 1.5
+          },
+          {
+            "s": "insônia de manutenção",
+            "peso": 1.4
+          },
+          {
+            "s": "despertar precoce",
+            "peso": 1.3
+          },
+          {
+            "s": "sono não reparador",
+            "peso": 1.4
+          },
+          {
+            "s": "fadiga diurna",
+            "peso": 1.3
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.2
+          },
+          {
+            "s": "falta de concentração",
+            "peso": 1.2
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "insônia inicial"
+          ]
+        }
+      },
+      {
+        "doenca": "Dependência de Álcool",
+        "tipo": "psicologico",
+        "descricao": "Transtorno do uso de álcool caracterizado por padrão compulsivo de consumo, tolerância crescente, síndrome de abstinência e prejuízo funcional.",
+        "tratamento": "Desintoxicação supervisionada, benzodiazepínicos na abstinência, naltrexona, acamprosato, dissulfiram, psicoterapia, grupos de apoio (AA).",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "uso compulsivo de substância",
+            "peso": 1.6
+          },
+          {
+            "s": "tolerância aumentada",
+            "peso": 1.5
+          },
+          {
+            "s": "síndrome de abstinência",
+            "peso": 1.5
+          },
+          {
+            "s": "tremores por abstinência",
+            "peso": 1.4
+          },
+          {
+            "s": "fissura",
+            "peso": 1.4
+          },
+          {
+            "s": "negação do problema",
+            "peso": 1.3
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.2
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          },
+          {
+            "s": "depressão",
+            "peso": 1.2
+          },
+          {
+            "s": "insônia",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "uso compulsivo de substância",
+            "tolerância aumentada"
+          ]
+        }
+      },
+      {
+        "doenca": "Dependência de Substâncias Psicoativas",
+        "tipo": "psicologico",
+        "descricao": "Transtorno do uso de substâncias (cocaína, crack, maconha, opioides, etc.) com padrão compulsivo, tolerância e abstinência.",
+        "tratamento": "Desintoxicação, reposição medicamentosa (metadona/buprenorfina para opioides), psicoterapia, internação em CAPS-AD ou comunidade terapêutica.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "fissura",
+            "peso": 1.6
+          },
+          {
+            "s": "compulsão por substância",
+            "peso": 1.5
+          },
+          {
+            "s": "abstinência",
+            "peso": 1.5
+          },
+          {
+            "s": "tolerância aumentada",
+            "peso": 1.4
+          },
+          {
+            "s": "recaída frequente",
+            "peso": 1.3
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.3
+          },
+          {
+            "s": "mentira recorrente",
+            "peso": 1.2
+          },
+          {
+            "s": "dependência psicológica",
+            "peso": 1.4
+          },
+          {
+            "s": "dependência física",
+            "peso": 1.4
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "fissura",
+            "compulsão por substância"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno do Espectro Autista (TEA)",
+        "tipo": "psicologico",
+        "descricao": "Transtorno do neurodesenvolvimento caracterizado por dificuldades na comunicação social e padrões restritos e repetitivos de comportamento e interesses.",
+        "tratamento": "Terapia ABA (análise do comportamento aplicado), fonoaudiologia, terapia ocupacional, PECS, comunicação aumentativa, psicoterapia adaptada.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "dificuldade de comunicação social",
+            "peso": 1.6
+          },
+          {
+            "s": "comportamento repetitivo",
+            "peso": 1.5
+          },
+          {
+            "s": "interesses restritos e intensos",
+            "peso": 1.4
+          },
+          {
+            "s": "rigidez de rotina",
+            "peso": 1.4
+          },
+          {
+            "s": "hipersensibilidade sensorial",
+            "peso": 1.3
+          },
+          {
+            "s": "dificuldade de contato visual",
+            "peso": 1.3
+          },
+          {
+            "s": "ecolalia",
+            "peso": 1.2
+          },
+          {
+            "s": "estereotipias motoras",
+            "peso": 1.2
+          },
+          {
+            "s": "meltdown",
+            "peso": 1.2
+          },
+          {
+            "s": "dificuldade de regulação emocional",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "dificuldade de comunicação social",
+            "comportamento repetitivo"
+          ]
+        }
+      },
+      {
+        "doenca": "Demência Vascular",
+        "tipo": "psicologico",
+        "descricao": "Perda progressiva de funções cognitivas causada por comprometimento da circulação cerebral, geralmente associada a AVCs múltiplos ou doença cerebrovascular.",
+        "tratamento": "Controle dos fatores de risco cardiovascular (HAS, DM, dislipidemia), antiagregantes, inibidores de colinesterase, estimulação cognitiva.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "perda de memória",
+            "peso": 1.5
+          },
+          {
+            "s": "confusão mental",
+            "peso": 1.4
+          },
+          {
+            "s": "desorientação temporal",
+            "peso": 1.4
+          },
+          {
+            "s": "dificuldade de planejamento",
+            "peso": 1.3
+          },
+          {
+            "s": "disfunção executiva",
+            "peso": 1.3
+          },
+          {
+            "s": "lentidão cognitiva",
+            "peso": 1.3
+          },
+          {
+            "s": "alteração de comportamento",
+            "peso": 1.2
+          },
+          {
+            "s": "marcha lenta",
+            "peso": 1.1
+          },
+          {
+            "s": "instabilidade ao andar",
+            "peso": 1.1
+          },
+          {
+            "s": "incontinência urinária",
+            "peso": 1.0
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "perda de memória",
+            "disfunção executiva"
+          ]
+        }
+      },
+      {
+        "doenca": "Hipocondria (Transtorno de Ansiedade de Doença)",
+        "tipo": "psicologico",
+        "descricao": "Preocupação excessiva e persistente de ter ou adquirir uma doença grave, apesar de exames normais e reasseguramento médico.",
+        "tratamento": "Terapia cognitivo-comportamental, ISRS, psicoeducação, redução de verificações de saúde e consultas médicas desnecessárias.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "preocupação excessiva",
+            "peso": 1.5
+          },
+          {
+            "s": "medo",
+            "peso": 1.4
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.4
+          },
+          {
+            "s": "verificação repetitiva",
+            "peso": 1.3
+          },
+          {
+            "s": "consultas médicas frequentes",
+            "peso": 1.3
+          },
+          {
+            "s": "busca excessiva de informações",
+            "peso": 1.2
+          },
+          {
+            "s": "catastrofização",
+            "peso": 1.3
+          },
+          {
+            "s": "pensamentos intrusivos",
+            "peso": 1.2
+          },
+          {
+            "s": "evitação",
+            "peso": 1.1
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "preocupação excessiva",
+            "medo"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno Dismórfico Corporal",
+        "tipo": "psicologico",
+        "descricao": "Preocupação obsessiva com um defeito percebido na aparência física que é imperceptível ou mínimo para os outros, causando sofrimento e prejuízo.",
+        "tratamento": "Terapia cognitivo-comportamental com exposição e prevenção de resposta, ISRS em doses elevadas, psicoeducação.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "distorção da imagem corporal",
+            "peso": 1.6
+          },
+          {
+            "s": "preocupação excessiva",
+            "peso": 1.5
+          },
+          {
+            "s": "verificação repetitiva",
+            "peso": 1.4
+          },
+          {
+            "s": "evitação social",
+            "peso": 1.3
+          },
+          {
+            "s": "rituais compulsivos",
+            "peso": 1.3
+          },
+          {
+            "s": "baixa autoestima",
+            "peso": 1.3
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.2
+          },
+          {
+            "s": "ideação suicida",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "distorção da imagem corporal",
+            "preocupação excessiva"
+          ]
+        }
+      },
+      {
+        "doenca": "Tricotilomania",
+        "tipo": "psicologico",
+        "descricao": "Transtorno do controle de impulsos caracterizado pela compulsão recorrente de arrancar os próprios cabelos, sobrancelhas ou pelos, causando perda capilar visível.",
+        "tratamento": "Terapia cognitivo-comportamental (inversão de hábito), terapia de aceitação e compromisso, ISRS, N-acetilcisteína.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "alopecia",
+            "peso": 1.6
+          },
+          {
+            "s": "queda de cabelo",
+            "peso": 1.5
+          },
+          {
+            "s": "compulsão",
+            "peso": 1.5
+          },
+          {
+            "s": "tensão antes do ato",
+            "peso": 1.3
+          },
+          {
+            "s": "alívio após o ato",
+            "peso": 1.3
+          },
+          {
+            "s": "vergonha",
+            "peso": 1.2
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.1
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "alopecia",
+            "compulsão"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno de Adaptação",
+        "tipo": "psicologico",
+        "descricao": "Resposta emocional ou comportamental desproporcional e desadaptativa a um estressor identificável, como luto, divórcio, demissão ou diagnóstico de doença.",
+        "tratamento": "Psicoterapia (TCC, psicoterapia de apoio, psicoterapia breve), manejo do estressor, ISRS em casos com sintomas depressivos significativos.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "ansiedade",
+            "peso": 1.4
+          },
+          {
+            "s": "depressão",
+            "peso": 1.3
+          },
+          {
+            "s": "tristeza",
+            "peso": 1.3
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.2
+          },
+          {
+            "s": "choro fácil",
+            "peso": 1.2
+          },
+          {
+            "s": "insônia",
+            "peso": 1.2
+          },
+          {
+            "s": "falta de concentração",
+            "peso": 1.1
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.1
+          },
+          {
+            "s": "desmotivação",
+            "peso": 1.1
+          },
+          {
+            "s": "preocupação excessiva",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 3,
+          "sintomas_obrigatorios": [
+            "ansiedade"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno da Personalidade Antissocial",
+        "tipo": "psicologico",
+        "descricao": "Padrão persistente de desrespeito e violação dos direitos dos outros, com ausência de empatia e remorso. Frequentemente associado a histórico de conduta disruptiva na infância.",
+        "tratamento": "Psicoterapia de longo prazo, terapia cognitivo-comportamental, manejo de contingências, tratamento de comorbidades como abuso de substâncias.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "impulsividade",
+            "peso": 1.4
+          },
+          {
+            "s": "agressividade",
+            "peso": 1.4
+          },
+          {
+            "s": "mentira recorrente",
+            "peso": 1.3
+          },
+          {
+            "s": "desconfiança",
+            "peso": 1.2
+          },
+          {
+            "s": "comportamento de risco",
+            "peso": 1.3
+          },
+          {
+            "s": "ausência de remorso",
+            "peso": 1.4
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.2
+          },
+          {
+            "s": "instabilidade emocional",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "mentira recorrente",
+            "ausência de remorso"
+          ]
+        }
+      },
+      {
+        "doenca": "Luto Prolongado",
+        "tipo": "psicologico",
+        "descricao": "Resposta ao luto que persiste além do esperado culturalmente e interfere gravemente no funcionamento, com saudade intensa e dificuldade de aceitação da perda.",
+        "tratamento": "Terapia do luto prolongado, terapia cognitivo-comportamental focada no luto, grupos de apoio, ISRS para sintomas depressivos associados.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "tristeza profunda",
+            "peso": 1.5
+          },
+          {
+            "s": "anedonia",
+            "peso": 1.4
+          },
+          {
+            "s": "saudade intensa",
+            "peso": 1.5
+          },
+          {
+            "s": "dificuldade de aceitação",
+            "peso": 1.4
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.3
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          },
+          {
+            "s": "choro frequente",
+            "peso": 1.3
+          },
+          {
+            "s": "insônia",
+            "peso": 1.2
+          },
+          {
+            "s": "desesperança",
+            "peso": 1.3
+          },
+          {
+            "s": "pensamentos de morte",
+            "peso": 1.2
+          }
+        ],
+        "condicoes": {
+          "min_sintomas": 4,
+          "sintomas_obrigatorios": [
+            "tristeza profunda",
+            "saudade intensa"
+          ]
+        }
+      },
+      {
+        "doenca": "Transtorno Dissociativo de Identidade",
+        "tipo": "mental",
+        "descricao": "Transtorno raro caracterizado pela presença de duas ou mais identidades distintas que assumem controle do comportamento.",
+        "tratamento": "Psicoterapia de longo prazo voltada à integração de identidades, frequentemente associada a tratamento de trauma.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "transtorno dissociativo de identidade",
+            "peso": 1.6
+          },
+          {
+            "s": "amnésia dissociativa",
+            "peso": 1.5
+          },
+          {
+            "s": "sentir-se como pessoas diferentes em momentos diferentes",
+            "peso": 1.6
+          },
+          {
+            "s": "lacunas de memória sobre períodos do dia",
+            "peso": 1.3
+          },
+          {
+            "s": "sensação de ser outra pessoa",
+            "peso": 1.4
+          },
+          {
+            "s": "vozes internas conflitantes",
+            "peso": 1.2
+          },
+          {
+            "s": "despersonalização",
+            "peso": 1.0
+          },
+          {
+            "s": "desrealização",
+            "peso": 0.9
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno do Jogo Patológico",
+        "tipo": "mental",
+        "descricao": "Padrão persistente de comportamento de jogo que causa prejuízos significativos na vida pessoal, financeira e social.",
+        "tratamento": "Terapia cognitivo-comportamental, grupos de apoio (ex: Jogadores Anônimos), tratamento de comorbidades.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "jogo patológico",
+            "peso": 1.6
+          },
+          {
+            "s": "necessidade de aumentar a dose para sentir o mesmo efeito",
+            "peso": 1.1
+          },
+          {
+            "s": "tentativas frustradas de reduzir o uso",
+            "peso": 1.3
+          },
+          {
+            "s": "mentira recorrente",
+            "peso": 1.2
+          },
+          {
+            "s": "gastos excessivos",
+            "peso": 1.4
+          },
+          {
+            "s": "abandono de atividades importantes por causa do uso",
+            "peso": 1.2
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 0.7
+          },
+          {
+            "s": "ansiedade",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Ortorexia Nervosa",
+        "tipo": "mental",
+        "descricao": "Preocupação obsessiva com alimentação saudável que leva a restrições alimentares extremas e prejuízo funcional.",
+        "tratamento": "Psicoterapia, acompanhamento nutricional, abordagem multidisciplinar para flexibilizar crenças alimentares rígidas.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "ortorexia",
+            "peso": 1.5
+          },
+          {
+            "s": "preocupação excessiva com alimentação saudável",
+            "peso": 1.5
+          },
+          {
+            "s": "restrição alimentar",
+            "peso": 1.2
+          },
+          {
+            "s": "ansiedade",
+            "peso": 0.8
+          },
+          {
+            "s": "isolamento social",
+            "peso": 0.7
+          },
+          {
+            "s": "perfeccionismo",
+            "peso": 0.9
+          },
+          {
+            "s": "rigidez de rotina",
+            "peso": 0.8
+          },
+          {
+            "s": "perda de peso",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Mutismo Seletivo",
+        "tipo": "mental",
+        "descricao": "Incapacidade consistente de falar em situações sociais específicas, apesar de falar normalmente em outros contextos.",
+        "tratamento": "Terapia comportamental gradual de exposição, envolvimento escolar e familiar, eventualmente medicação para ansiedade.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "mutismo seletivo",
+            "peso": 1.6
+          },
+          {
+            "s": "evitação de situações sociais",
+            "peso": 1.3
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.0
+          },
+          {
+            "s": "timidez excessiva",
+            "peso": 1.1
+          },
+          {
+            "s": "dificuldade de contato visual",
+            "peso": 0.8
+          },
+          {
+            "s": "isolamento social",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno de Ciúme Patológico",
+        "tipo": "mental",
+        "descricao": "Padrão persistente de ciúme excessivo e infundado que causa sofrimento e prejuízo nos relacionamentos.",
+        "tratamento": "Psicoterapia individual e de casal, trabalho sobre apego e autoestima, tratamento de comorbidades ansiosas.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "ciúme patológico",
+            "peso": 1.6
+          },
+          {
+            "s": "possessividade excessiva",
+            "peso": 1.4
+          },
+          {
+            "s": "desconfiança crônica",
+            "peso": 1.2
+          },
+          {
+            "s": "apego ansioso",
+            "peso": 1.0
+          },
+          {
+            "s": "medo de abandono",
+            "peso": 1.1
+          },
+          {
+            "s": "controle excessivo do parceiro",
+            "peso": 1.2
+          },
+          {
+            "s": "raiva intensa",
+            "peso": 0.8
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno de Acumulação (Hoarding)",
+        "tipo": "mental",
+        "descricao": "Dificuldade persistente em descartar pertences, resultando em acúmulo excessivo que compromete a habitabilidade do espaço.",
+        "tratamento": "Terapia cognitivo-comportamental especializada, intervenções domiciliares graduais, apoio familiar.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "acumulação compulsiva",
+            "peso": 1.6
+          },
+          {
+            "s": "colecionismo patológico",
+            "peso": 1.3
+          },
+          {
+            "s": "dificuldade para tomada de decisão",
+            "peso": 1.0
+          },
+          {
+            "s": "ansiedade",
+            "peso": 0.8
+          },
+          {
+            "s": "isolamento social",
+            "peso": 0.7
+          },
+          {
+            "s": "desorganização",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno de Despersonalização-Desrealização",
+        "tipo": "mental",
+        "descricao": "Episódios persistentes de sensação de distanciamento de si mesmo ou do ambiente, com percepção da realidade preservada.",
+        "tratamento": "Psicoterapia (especialmente focada em trauma e ansiedade), técnicas de ancoragem, tratamento de comorbidades.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "despersonalização",
+            "peso": 1.6
+          },
+          {
+            "s": "desrealização",
+            "peso": 1.6
+          },
+          {
+            "s": "sensação de irrealidade",
+            "peso": 1.3
+          },
+          {
+            "s": "sensação de assistir a própria vida de fora",
+            "peso": 1.4
+          },
+          {
+            "s": "sensação de estar fora do corpo",
+            "peso": 1.2
+          },
+          {
+            "s": "ansiedade",
+            "peso": 0.8
+          },
+          {
+            "s": "dificuldade para reconhecer as próprias emoções",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno Esquizoafetivo",
+        "tipo": "mental",
+        "descricao": "Transtorno que combina sintomas de esquizofrenia (psicose) com sintomas de transtorno de humor (depressão ou mania).",
+        "tratamento": "Antipsicóticos combinados com estabilizadores de humor ou antidepressivos, acompanhamento psicossocial contínuo.",
+        "severidade": "grave",
+        "sintomas": [
+          {
+            "s": "delírio",
+            "peso": 1.5
+          },
+          {
+            "s": "alucinação auditiva",
+            "peso": 1.4
+          },
+          {
+            "s": "tristeza profunda",
+            "peso": 1.0
+          },
+          {
+            "s": "euforia",
+            "peso": 0.9
+          },
+          {
+            "s": "desorganização do pensamento",
+            "peso": 1.1
+          },
+          {
+            "s": "isolamento social",
+            "peso": 0.8
+          },
+          {
+            "s": "embotamento afetivo",
+            "peso": 0.9
+          },
+          {
+            "s": "alteração de comportamento",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno Ciclotímico",
+        "tipo": "mental",
+        "descricao": "Forma crônica e mais leve de transtorno bipolar, com oscilações de humor entre hipomania e depressão leve por pelo menos 2 anos.",
+        "tratamento": "Estabilizadores de humor, psicoterapia, psicoeducação e monitoramento do humor a longo prazo.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "ciclotimia",
+            "peso": 1.5
+          },
+          {
+            "s": "oscilação de humor",
+            "peso": 1.4
+          },
+          {
+            "s": "altos e baixos",
+            "peso": 1.2
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 0.9
+          },
+          {
+            "s": "hipomania",
+            "peso": 1.1
+          },
+          {
+            "s": "tristeza",
+            "peso": 0.8
+          },
+          {
+            "s": "labilidade emocional",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Síndrome das Pernas Inquietas",
+        "tipo": "mental",
+        "descricao": "Distúrbio do sono caracterizado por necessidade incontrolável de mover as pernas, geralmente piorando no período noturno.",
+        "tratamento": "Medicações dopaminérgicas, correção de deficiências (ferro), higiene do sono, evitar estimulantes.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "síndrome das pernas inquietas",
+            "peso": 1.6
+          },
+          {
+            "s": "pernas inquietas",
+            "peso": 1.5
+          },
+          {
+            "s": "dificuldade para dormir",
+            "peso": 1.0
+          },
+          {
+            "s": "mioclonias noturnas",
+            "peso": 1.0
+          },
+          {
+            "s": "sono não reparador",
+            "peso": 0.9
+          },
+          {
+            "s": "fadiga diurna",
+            "peso": 0.8
+          }
+        ]
+      },
+      {
+        "doenca": "Narcolepsia",
+        "tipo": "mental",
+        "descricao": "Distúrbio neurológico crônico do sono caracterizado por sonolência excessiva diurna e episódios súbitos de sono.",
+        "tratamento": "Estimulantes para sonolência, medicações para cataplexia, organização de sonecas programadas.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "narcolepsia",
+            "peso": 1.6
+          },
+          {
+            "s": "sonolência excessiva",
+            "peso": 1.4
+          },
+          {
+            "s": "cataplexia",
+            "peso": 1.3
+          },
+          {
+            "s": "paralisia do sono",
+            "peso": 1.1
+          },
+          {
+            "s": "alucinações hipnagógicas",
+            "peso": 1.0
+          },
+          {
+            "s": "sono não reparador",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno de Personalidade Esquiva",
+        "tipo": "mental",
+        "descricao": "Padrão de inibição social, sentimentos de inadequação e hipersensibilidade à avaliação negativa.",
+        "tratamento": "Psicoterapia de longo prazo, terapia cognitivo-comportamental focada em exposição social gradual.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "evitação de situações sociais",
+            "peso": 1.4
+          },
+          {
+            "s": "sentimento de inadequação",
+            "peso": 1.3
+          },
+          {
+            "s": "medo de interações sociais",
+            "peso": 1.3
+          },
+          {
+            "s": "baixa autoestima",
+            "peso": 1.1
+          },
+          {
+            "s": "isolamento social",
+            "peso": 1.0
+          },
+          {
+            "s": "hipersensibilidade a críticas",
+            "peso": 1.1
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno de Personalidade Dependente",
+        "tipo": "mental",
+        "descricao": "Necessidade excessiva e generalizada de ser cuidado, levando a comportamento submisso e medo de separação.",
+        "tratamento": "Psicoterapia voltada ao desenvolvimento de autonomia e autoconfiança, trabalho sobre padrões de apego.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "medo de abandono",
+            "peso": 1.4
+          },
+          {
+            "s": "dificuldade para tomada de decisão",
+            "peso": 1.3
+          },
+          {
+            "s": "baixa autoestima",
+            "peso": 1.1
+          },
+          {
+            "s": "apego ansioso",
+            "peso": 1.2
+          },
+          {
+            "s": "dificuldade de relacionamento",
+            "peso": 0.8
+          },
+          {
+            "s": "insegurança",
+            "peso": 1.0
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno Explosivo Intermitente",
+        "tipo": "mental",
+        "descricao": "Episódios recorrentes de agressividade impulsiva desproporcional à situação que os desencadeia.",
+        "tratamento": "Terapia cognitivo-comportamental para controle de impulsos, eventual uso de estabilizadores de humor.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "raiva intensa",
+            "peso": 1.5
+          },
+          {
+            "s": "agressividade",
+            "peso": 1.5
+          },
+          {
+            "s": "impulsividade",
+            "peso": 1.3
+          },
+          {
+            "s": "irritabilidade",
+            "peso": 1.1
+          },
+          {
+            "s": "remorso",
+            "peso": 0.8
+          },
+          {
+            "s": "tensão antes do ato",
+            "peso": 1.0
+          },
+          {
+            "s": "alívio após o ato",
+            "peso": 0.7
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno de Ansiedade de Separação",
+        "tipo": "mental",
+        "descricao": "Medo ou ansiedade excessiva relacionada à separação de figuras de apego, podendo ocorrer em crianças e adultos.",
+        "tratamento": "Terapia cognitivo-comportamental, psicoeducação familiar, eventual uso de medicação ansiolítica.",
+        "severidade": "leve",
+        "sintomas": [
+          {
+            "s": "medo de abandono",
+            "peso": 1.4
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.2
+          },
+          {
+            "s": "apego ansioso",
+            "peso": 1.2
+          },
+          {
+            "s": "preocupação excessiva",
+            "peso": 1.0
+          },
+          {
+            "s": "dificuldade para dormir longe de figuras de apego",
+            "peso": 1.1
+          },
+          {
+            "s": "pesadelos",
+            "peso": 0.6
+          }
+        ]
+      },
+      {
+        "doenca": "Transtorno de Estresse Agudo",
+        "tipo": "mental",
+        "descricao": "Reação intensa a um evento traumático que ocorre nas primeiras semanas após o trauma, podendo evoluir para TEPT.",
+        "tratamento": "Psicoterapia breve focada em trauma, suporte psicossocial imediato, monitoramento da evolução dos sintomas.",
+        "severidade": "moderada",
+        "sintomas": [
+          {
+            "s": "flashbacks",
+            "peso": 1.4
+          },
+          {
+            "s": "hipervigilância",
+            "peso": 1.3
+          },
+          {
+            "s": "evitação",
+            "peso": 1.2
+          },
+          {
+            "s": "resposta de sobressalto",
+            "peso": 1.1
+          },
+          {
+            "s": "ansiedade",
+            "peso": 1.0
+          },
+          {
+            "s": "dificuldade para dormir",
+            "peso": 0.9
+          },
+          {
+            "s": "embotamento emocional",
+            "peso": 0.8
+          }
+        ]
+      }
+    ]
+  }
+}

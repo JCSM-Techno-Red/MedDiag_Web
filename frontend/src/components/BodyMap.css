@@ -1,0 +1,360 @@
+.bmap {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.bmap-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.bmap-toggle {
+  display: flex;
+  background: var(--paper);
+  border: 1px solid var(--linha);
+  border-radius: var(--radius-sm);
+  padding: 3px;
+  gap: 3px;
+}
+
+.bmap-toggle button {
+  border: none;
+  background: transparent;
+  padding: 6px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 5px;
+  color: var(--texto-suave);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.bmap-toggle button:hover {
+  color: var(--ink);
+}
+
+.bmap-toggle button.active {
+  background: var(--petrol);
+  color: #fff;
+}
+
+.bmap-limpar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: transparent;
+  color: var(--texto-fraco);
+  font-size: 12.5px;
+  cursor: pointer;
+  padding: 5px 8px;
+  border-radius: var(--radius-sm);
+  transition: background 0.15s ease, color 0.15s ease;
+}
+
+.bmap-limpar:hover {
+  background: var(--terracota-bg);
+  color: var(--terracota);
+}
+
+.bmap-canvas-wrap {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  background: var(--paper);
+  border: 1px solid var(--linha);
+  border-radius: var(--radius-md);
+  padding: 16px 10px;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.bmap-svg {
+  width: 100%;
+  max-width: 270px;
+  height: auto;
+  touch-action: manipulation;
+}
+
+.bmap-sombra {
+  fill: var(--ink);
+  opacity: 0.07;
+  filter: blur(1.5px);
+}
+
+/* Camada de base: preenche a silhueta original (cantos retos) por baixo
+   da camada arredondada, para nunca "vazar" a cor do papel entre duas
+   regiões vizinhas quando os cantos de cada uma são cortados. */
+.bmap-regiao-base {
+  fill: #DCC49E;
+  stroke: none;
+  pointer-events: none;
+}
+
+.bmap-regiao {
+  fill: var(--bmap-pele, #EDDFCB);
+  stroke: #B59B76;
+  stroke-width: 0.9;
+  stroke-linejoin: round;
+  cursor: pointer;
+  transition: fill 0.18s ease, stroke 0.18s ease, filter 0.18s ease;
+}
+
+.bmap-regiao:hover {
+  fill: var(--bmap-pele-hover, #E2CBA9);
+  stroke: var(--petrol-light);
+}
+
+.bmap-regiao:focus-visible {
+  outline: 2px solid var(--petrol-light);
+  outline-offset: 1px;
+}
+
+.bmap-regiao-leitura {
+  cursor: default;
+  pointer-events: none;
+}
+
+.bmap-regiao-selecionada,
+.bmap-regiao-selecionada:hover {
+  fill: var(--bmap-pele-sel, var(--terracota));
+  stroke: var(--terracota);
+  stroke-width: 1.1;
+  filter: var(--bmap-glow, none);
+}
+
+.bmap-marcador {
+  stroke: #fff;
+  stroke-width: 1.5;
+  pointer-events: none;
+}
+
+.bmap-marcador-pulso {
+  stroke-width: 1.5;
+  opacity: 0.7;
+  pointer-events: none;
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bmap-pulso 1.8s ease-out infinite;
+}
+
+@keyframes bmap-pulso {
+  0% {
+    transform: scale(1);
+    opacity: 0.55;
+  }
+  100% {
+    transform: scale(2.2);
+    opacity: 0;
+  }
+}
+
+/* --- Painel de detalhes da região --- */
+.bmap-painel {
+  position: absolute;
+  top: 10px;
+  right: -6px;
+  transform: translateX(100%);
+  width: 240px;
+  background: var(--paper-raised);
+  border: 1px solid var(--linha);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-pop);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  animation: bmap-painel-in 0.15s ease;
+  z-index: 5;
+}
+
+@keyframes bmap-painel-in {
+  from {
+    opacity: 0;
+    transform: translateX(100%) translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(100%) translateY(0);
+  }
+}
+
+@media (max-width: 900px) {
+  .bmap-painel {
+    position: static;
+    transform: none;
+    width: 100%;
+    margin-top: 10px;
+    animation: none;
+  }
+}
+
+.bmap-painel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.bmap-painel-header strong {
+  font-size: 14px;
+  color: var(--ink);
+}
+
+.bmap-painel-fechar {
+  border: none;
+  background: transparent;
+  color: var(--texto-fraco);
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 4px;
+  display: flex;
+}
+
+.bmap-painel-fechar:hover {
+  color: var(--ink);
+  background: var(--paper);
+}
+
+.bmap-painel-secao {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.bmap-painel-rotulo {
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--texto-fraco);
+}
+
+.bmap-escala {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 4px;
+}
+
+.bmap-escala-item {
+  --cor-escala: var(--petrol);
+  border: 1.5px solid var(--linha-forte);
+  background: var(--paper-raised);
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-family: var(--mono);
+  font-weight: 600;
+  padding: 5px 0;
+  cursor: pointer;
+  color: var(--texto-suave);
+  transition: all 0.12s ease;
+}
+
+.bmap-escala-item:hover {
+  border-color: var(--cor-escala);
+}
+
+.bmap-escala-item.ativo {
+  background: var(--cor-escala);
+  border-color: var(--cor-escala);
+  color: #fff;
+}
+
+.bmap-escala-legenda {
+  font-size: 12px;
+  color: var(--texto-suave);
+  font-style: italic;
+}
+
+.bmap-select,
+.bmap-textarea {
+  border: 1px solid var(--linha-forte);
+  border-radius: var(--radius-sm);
+  padding: 7px 9px;
+  font-size: 13px;
+  font-family: inherit;
+  color: var(--ink);
+  background: var(--paper-raised);
+  resize: vertical;
+}
+
+.bmap-select:focus,
+.bmap-textarea:focus {
+  outline: none;
+  border-color: var(--petrol-light);
+}
+
+.bmap-painel-acoes {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.bmap-painel-acoes .btn {
+  padding: 7px 12px;
+  font-size: 12.5px;
+}
+
+/* --- Lista de regiões selecionadas --- */
+.bmap-lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.bmap-lista-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 9px;
+  border-radius: var(--radius-sm);
+  background: var(--paper);
+  border: 1px solid var(--linha);
+}
+
+.bmap-lista-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.bmap-lista-texto {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  font-size: 12.5px;
+}
+
+.bmap-lista-texto strong {
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.bmap-lista-meta {
+  color: var(--texto-fraco);
+  font-size: 11.5px;
+}
+
+.bmap-lista-remover {
+  border: none;
+  background: transparent;
+  color: var(--texto-fraco);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: 4px;
+  display: flex;
+  flex-shrink: 0;
+}
+
+.bmap-lista-remover:hover {
+  background: var(--terracota-bg);
+  color: var(--terracota);
+}
